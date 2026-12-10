@@ -1,0 +1,279 @@
+{
+ "fraud_intrusion_25": {
+  "mixed": 3,
+  "quantum_better": 10,
+  "classical_better": 4,
+  "no_baseline": 5,
+  "tie": 3
+ },
+ "rq3_with_baseline": 20,
+ "rq3_by_match": {
+  "yes": {
+   "classical_better": 1,
+   "tie": 2
+  },
+  "partial": {
+   "quantum_better": 7,
+   "tie": 1,
+   "classical_better": 3,
+   "mixed": 1
+  },
+  "no": {
+   "mixed": 2,
+   "quantum_better": 3
+  }
+ },
+ "all24_by_match": {
+  "yes": {
+   "classical_better": 1,
+   "tie": 2
+  },
+  "partial": {
+   "quantum_better": 9,
+   "tie": 1,
+   "classical_better": 3,
+   "mixed": 1
+  },
+  "no": {
+   "mixed": 2,
+   "quantum_better": 5
+  }
+ },
+ "all24_outcome": {
+  "classical_better": 4,
+  "tie": 3,
+  "quantum_better": 14,
+  "mixed": 3
+ },
+ "lfl": {
+  "n": 14,
+  "winner": {
+   "Cl.": 1,
+   "Qu.": 9,
+   "Tie": 2,
+   "Mix.": 2
+  },
+  "matched": 4
+ },
+ "lfl_without_flagged": {
+  "n": 8,
+  "winner": {
+   "Cl.": 1,
+   "Tie": 2,
+   "Qu.": 4,
+   "Mix.": 1
+  },
+  "matched": 4
+ },
+ "within_by_setting": {
+  "S_or_SD": {
+   "Cl.": 2,
+   "Qu.": 8,
+   "Tie": 2,
+   "Mix.": 1
+  },
+  "D": {
+   "Tie": 1,
+   "Mix.": 1,
+   "Cl.": 2,
+   "Qu.": 3
+  },
+  "L": {
+   "Qu.": 3,
+   "Mix.": 1
+  }
+ },
+ "within_n_by_setting": {
+  "S_or_SD": 13,
+  "D": 7,
+  "L": 4
+ },
+ "trainability_30": {
+  "measured": {
+   "classical_better": 1
+  },
+  "discussed": {
+   "no_baseline": 4,
+   "tie": 1,
+   "quantum_better": 3,
+   "classical_better": 1
+  },
+  "none": {
+   "mixed": 3,
+   "quantum_better": 11,
+   "classical_better": 2,
+   "tie": 2,
+   "no_baseline": 2
+  }
+ },
+ "trainability_30_without_flagged": {
+  "n": 17,
+  "measured": 1
+ },
+ "QA1": {
+  "yes": 9,
+  "part": 8,
+  "no": 7,
+  "mean": 0.542
+ },
+ "QA2": {
+  "yes": 6,
+  "part": 2,
+  "no": 16,
+  "mean": 0.292
+ },
+ "QA3": {
+  "yes": 4,
+  "part": 16,
+  "no": 4,
+  "mean": 0.5
+ },
+ "QA4": {
+  "yes": 9,
+  "part": 5,
+  "no": 10,
+  "mean": 0.479
+ },
+ "QA5": {
+  "yes": 6,
+  "part": 3,
+  "no": 15,
+  "mean": 0.312
+ },
+ "QA_total_mean": 2.125,
+ "QA_hi": {
+  "n": 7,
+  "outcome": {
+   "classical_better": 2,
+   "tie": 2,
+   "mixed": 2,
+   "quantum_better": 1
+  },
+  "rids": [
+   "R002",
+   "R004",
+   "R010",
+   "R012",
+   "R034",
+   "R037",
+   "R047"
+  ]
+ },
+ "QA_lo": {
+  "n": 17,
+  "outcome": {
+   "quantum_better": 13,
+   "tie": 1,
+   "mixed": 1,
+   "classical_better": 2
+  }
+ },
+ "QA_hi_without_flagged": {
+  "n": 6,
+  "outcome": {
+   "classical_better": 2,
+   "tie": 2,
+   "mixed": 2
+  }
+ },
+ "QA_lo_without_flagged": {
+  "n": 6,
+  "outcome": {
+   "tie": 1,
+   "quantum_better": 4,
+   "mixed": 1
+  }
+ },
+ "QA2_stated_search": 6,
+ "QA2_partial": 2,
+ "QA4_full": 9,
+ "hardware_empirical_ids": [
+  "R006",
+  "R017",
+  "R021",
+  "R037",
+  "R044",
+  "R045",
+  "R049"
+ ],
+ "hardware_in_24": [
+  "R006",
+  "R021",
+  "R037",
+  "R044",
+  "R045"
+ ],
+ "rq3_without_flagged": {
+  "n": 11,
+  "outcome": {
+   "classical_better": 2,
+   "tie": 3,
+   "mixed": 3,
+   "quantum_better": 3
+  },
+  "qu_rids": [
+   "R020",
+   "R028",
+   "R030"
+  ]
+ },
+ "all24_without_flagged": {
+  "n": 12,
+  "outcome": {
+   "classical_better": 2,
+   "tie": 3,
+   "mixed": 3,
+   "quantum_better": 4
+  },
+  "by_match": {
+   "yes": {
+    "classical_better": 1,
+    "tie": 2
+   },
+   "partial": {
+    "tie": 1,
+    "quantum_better": 3,
+    "mixed": 1,
+    "classical_better": 1
+   },
+   "no": {
+    "mixed": 2,
+    "quantum_better": 1
+   }
+  }
+ },
+ "flagged_by_domain": {
+  "cyber": 5,
+  "finance": 5,
+  "ledger": 4
+ },
+ "flagged_in_24": [
+  "R005",
+  "R026",
+  "R027",
+  "R034",
+  "R035",
+  "R038",
+  "R043",
+  "R044",
+  "R045",
+  "R046",
+  "R048",
+  "R052"
+ ],
+ "flagged_in_30_empirical": [
+  "R005",
+  "R026",
+  "R027",
+  "R034",
+  "R035",
+  "R036",
+  "R038",
+  "R043",
+  "R044",
+  "R045",
+  "R046",
+  "R048",
+  "R052"
+ ]
+}

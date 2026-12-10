@@ -1,0 +1,25 @@
+rid,sid,bibkey,domain,matched,outcome,QA1,QA2,QA3,QA4,QA5,total,note
+R002,S009,dinut2026comparative,finance,yes,classical_better,1.0,1.0,1.0,1.0,1.0,5.0,Tuned GBDT/SVM; AUPRC+MCC; depolarizing noise; bootstrap 95% CI
+R004,S023,bellante2025evaluating,cyber,yes,tie,1.0,1.0,0.5,0.5,0.0,3.0,Tuned PCA IDS; F1/P/R; estimation-error emulation; no stat test
+R005,S029,innan2024financial,finance,partial,quantum_better,1.0,0.0,1.0,0.0,0.0,2.0,Untuned GraphSAGE; PR-AUC/F1; noiseless Qiskit; no stat test
+R006,S034,wang2024quantum,finance,partial,quantum_better,0.0,0.0,0.5,1.0,0.0,1.5,Non-learned Louvain/SA; recall reported; CIM optical hardware
+R010,S046,grossi2022mixed,finance,no,mixed,0.5,1.0,0.5,1.0,0.0,3.0,Different family tuned XGB/RF (diff. feature count); bal. acc.; ibm_cairo noise
+R012,S050,herr2021anomaly,finance,yes,tie,1.0,1.0,0.5,0.5,1.0,4.0,"Swept WGAN-GP; F1; shot sampling; 1,000-sample bootstrap 95% CI"
+R020,S103,huot2024quantum,finance,no,quantum_better,0.0,0.0,1.0,1.0,0.0,2.0,Literature-copied CAE; AP/F1; IBM FakeCairo noise
+R021,S106,kukliansky2024network,cyber,no,mixed,0.0,0.0,0.5,1.0,0.0,1.5,Literature-copied baselines; F1; IonQ noise + IonQ Aria-1
+R025,S166,durgut2025hybrid,ledger,partial,quantum_better,1.0,0.0,0.5,0.0,1.0,2.5,Default DNN; F1/P/R; noiseless PennyLane; Wilcoxon + ANOVA + eta^2
+R026,S167,sridhar2025ascertaining,ledger,no,quantum_better,0.0,0.0,0.5,1.0,1.0,2.5,Rule-based static analyzers; F1/P/R; depolarizing noise; McNemar
+R027,S169,das2025qfdnn,finance,partial,classical_better,0.5,0.0,0.5,1.0,1.0,3.0,Different family default ML; F1/P/R; 6 noise channels; t-test p-values
+R028,S170,li2025hqrnn,finance,partial,quantum_better,1.0,0.0,0.5,0.0,0.0,1.5,Fixed-setting RNN/CNN; F1/P/R; noiseless PennyLane (Gaussian input noise only)
+R030,S172,sawaika2025privacy,finance,partial,quantum_better,1.0,0.0,0.0,0.0,0.0,1.0,LSTM tuning n.r.; AUC/acc; noiseless PennyLane
+R034,S231,satpathy2026quantum,cyber,partial,quantum_better,0.5,1.0,0.5,0.0,1.0,3.0,Tuned 5-fold grid ML/GAT (diff. family); F1; statevector; 5x2 CV t-test + 95% CI
+R035,S235,nagarjun2025quantum,ledger,no,quantum_better,0.0,0.0,0.5,0.0,0.0,0.5,Literature-copied baselines; F1; quantum-inspired classical only
+R037,S241,stein2024exploring,cyber,partial,mixed,1.0,1.0,0.5,1.0,0.5,4.0,Tuned RBM same HP search; F1; D-Wave 2000Q/Advantage; 3 seeds
+R038,S243,kim2024quantum,cyber,no,quantum_better,0.0,0.0,0.0,0.0,0.0,0.0,Literature-copied baselines; acc only; noiseless simulator
+R043,S063,nayak2026quantum,ledger,partial,quantum_better,1.0,0.0,0.5,0.5,0.0,2.0,Untuned GNNs + ablation; F1/recall@k (contradictory Table 4); 512-shot test
+R044,S104,tudisco2024evaluating,finance,partial,quantum_better,0.5,0.0,1.0,1.0,0.0,2.5,Different family unsearched ML; PR curve/F2; ibm_brisbane/ibm_algiers
+R045,S122,wang2022integrating,finance,partial,classical_better,0.5,0.0,0.0,1.0,0.0,1.5,12 untuned methods (no SVM); AUROC/acc; D-Wave hybrid solver
+R046,S010,kerkatou2026hybrid,cyber,partial,quantum_better,1.0,0.5,0.5,0.0,0.0,2.0,SVM-RBF/RF/LR CV (grid n.r.); macro-F1; noiseless simulator
+R047,S145,danasabe2026qatnet,cyber,partial,classical_better,1.0,0.5,0.5,1.0,1.0,4.0,PCA-TabNet grid (GBDT n.r.); macro-F1; noisy sim for amp.; bootstrap 95% CI
+R048,S183,ss2025internet,cyber,no,quantum_better,0.5,0.0,0.5,0.0,0.0,1.0,Untuned SVC/RF with different test sets; F1/P/R; noiseless simulator
+R052,S221,kalinin2022security,cyber,partial,quantum_better,0.5,0.0,0.0,0.0,0.0,0.5,Untuned SVM/CNN (split n.r.); acc/ROC; noiseless emulation

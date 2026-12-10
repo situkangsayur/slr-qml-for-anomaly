@@ -1,0 +1,23 @@
+{
+ "rule_EC5": "Case is neither a blockchain/ledger, nor an attack on cryptography, nor fraud/anomaly detection in finance, nor intrusion detection on IT networks or hosts. Detectors for industrial control, medical devices, vehicles, or power systems are excluded unless the study uses a blockchain in its system or data (discussion alone does not count).",
+ "moved_to_EC5": {
+  "R035 S210": "Salek et al. 2023, quantum RBM on D-Wave for in-vehicle CAN-bus attacks; no blockchain. Was the only matched quantum win.",
+  "R036 S230": "Krishnakumari et al. 2026, quantum-driven graph attention for IoMT (WUSTL-EHMS); medical, no blockchain.",
+  "R040 S239": "Alharbi et al. 2025, QuantumTrust-FedChain on SWaT/TON_IoT. Excluded by the author's decision. Caveat: the full text describes and evaluates a shard-based Hyperledger Fabric 2.5 ledger for provenance of model updates (blockchain overhead <8.5%, storage per shard, ablation SBL -> No-Ledger), so under a literal reading of 'uses a blockchain in its system' it would stay. Its detection data are not ledger data.",
+  "R051 S015": "Badami 2026, QSVM on SWaT/HAI (industrial control); no blockchain. Matched, classical better.",
+  "R053 S147": "Acampora et al. 2026, quantum embedding for SWaT (industrial control); no blockchain. Matched, classical better.",
+  "R058 S072": "Tokgoz & Mosaiyebzadeh 2026, WUSTL-EHMS medical IoT; no blockchain. Matched, classical better.",
+  "R060 S229": "Ngo et al. 2026, QUPID on ICS power-system attack data (smart grid); no blockchain. Tie."
+ },
+ "moved_to_EC3": {
+  "R024 S131": "Kearney & Perez-Delgado 2021 (Array 10:100065). Qualitative analysis of Bitcoin, Ethereum, Litecoin, Monero, ZCash: applies known Shor/Grover attacks to protocol descriptions and assigns Low-Very High risk scores (Table 2). No experiment, no new resource estimate, attack, model or implementation; summarises prior work. Cited as background."
+ },
+ "checked_and_kept": {
+  "R038 S235": "Nagarjun et al. 2025: deploys a Hyperledger Besu PoA network (10 validators, Infura) and uses 10,000 Ethereum transactions collected via Etherscan for its audit module. Uses a blockchain -> kept. Correction: it does NOT use Elliptic (v4 text said Elliptic); its quantum-inspired VAE is evaluated on CICIDS2017.",
+  "R017 S082": "Baker et al. 2025: BTC-USDT exchange series labelled with Whale Alert on-chain large transfers -> ledger-derived labels, kept.",
+  "R018 S092, R047 S063": "Elliptic / Elliptic2 Bitcoin transaction data, kept.",
+  "R026 S166, R027 S167": "Smart-contract code (SmartBugs, SolidiFI), kept.",
+  "R011 S049, R056 S003, R057 S076, R034 S201": "Implementations on Fabric / LACChain Besu, kept (R034 implements Falcon-512 signatures, PQ TLS and a precompiled verifier on LACChain: primary, not a review).",
+  "secondary check": "All other selected studies report new experiments, implementations, resource estimates, attacks or analytical models (R001 new Shor ECDLP resource estimates; R043 new forecasting model with own dataset; R003 new benchmark runs; R008, R019, R033 new circuit/resource estimates; R013, R016, R032 new analyses with experiments or compiled circuits); all QML studies are coded empirical from full text."
+ }
+}

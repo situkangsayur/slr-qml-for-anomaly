@@ -1,0 +1,17 @@
+Data license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Hendri Karisma
+
+The CSV files and the BibTeX file in this repository are licensed under the
+Creative Commons Attribution 4.0 International License. You may share and adapt
+them for any purpose, including commercially, provided that you give appropriate
+credit, provide a link to the license, and indicate if changes were made.
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The license covers the review data compiled here (study records, coding,
+quality scores, search strings, and dataset descriptions). It does not cover the
+third-party datasets and papers that these records describe; each keeps its own
+license, listed in datasets.csv where known. The scripts in scripts/ are licensed
+under the MIT License (see LICENSE).

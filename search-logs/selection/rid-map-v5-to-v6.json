@@ -1,0 +1,262 @@
+{
+  "R001": {
+    "v6_rid": "R001",
+    "sid": "S001",
+    "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations"
+  },
+  "R002": {
+    "v6_rid": "R002",
+    "sid": "S009",
+    "title": "Comparative Analysis and Noise Robustness Study of Quantum Kernel Methods and Variational Quantum Classifiers for Financial Fraud Detection"
+  },
+  "R003": {
+    "v6_rid": "R003",
+    "sid": "S020",
+    "title": "Benchmarking Attacks on Learning with Errors"
+  },
+  "R004": {
+    "v6_rid": "R004",
+    "sid": "S023",
+    "title": "Evaluating the potential of quantum machine learning in cybersecurity: A case-study on PCA-based intrusion detection systems"
+  },
+  "R005": {
+    "v6_rid": "R005",
+    "sid": "S029",
+    "title": "Financial fraud detection using quantum graph neural networks"
+  },
+  "R006": {
+    "v6_rid": "R006",
+    "sid": "S034",
+    "title": "Quantum Computing in Community Detection for Anti-Fraud Applications"
+  },
+  "R007": {
+    "v6_rid": "R007",
+    "sid": "S037",
+    "title": "Variational quantum solutions to the Shortest Vector Problem"
+  },
+  "R008": {
+    "v6_rid": "R008",
+    "sid": "S044",
+    "title": "The impact of hardware specifications on reaching quantum advantage in the fault tolerant regime"
+  },
+  "R009": {
+    "v6_rid": "R009",
+    "sid": "S045",
+    "title": "SALSA: Attacking Lattice Cryptography with Transformers"
+  },
+  "R010": {
+    "v6_rid": "R010",
+    "sid": "S046",
+    "title": "Mixed Quantum–Classical Method for Fraud Detection With Quantum Feature Selection"
+  },
+  "R011": {
+    "v6_rid": "R011",
+    "sid": "S049",
+    "title": "PQFabric: A Permissioned Blockchain Secure from Both Classical and Quantum Attacks"
+  },
+  "R012": {
+    "v6_rid": "R012",
+    "sid": "S050",
+    "title": "Anomaly detection with variational quantum generative adversarial networks"
+  },
+  "R013": {
+    "v6_rid": "R013",
+    "sid": "S055",
+    "title": "Cool + Cruel = Dual, and New Benchmarks for Sparse LWE"
+  },
+  "R014": {
+    "v6_rid": "R014",
+    "sid": "S056",
+    "title": "Iterative partition-search variational quantum algorithm for solving the shortest-vector problem"
+  },
+  "R015": {
+    "v6_rid": "R015",
+    "sid": "S064",
+    "title": "Comparative performance analysis of quantum machine learning architectures for credit card fraud detection"
+  },
+  "R016": {
+    "v6_rid": "R016",
+    "sid": "S078",
+    "title": "Heuristic Time Complexity of NISQ Shortest-Vector-Problem Solvers"
+  },
+  "R017": {
+    "v6_rid": "R017",
+    "sid": "S082",
+    "title": "Quantum Variational Rewinding for Time Series Anomaly Detection"
+  },
+  "R018": {
+    "v6_rid": "R018",
+    "sid": "S092",
+    "title": "Towards Quantum-Ready Blockchain Fraud Detection via Ensemble Graph Neural Networks"
+  },
+  "R019": {
+    "v6_rid": "R019",
+    "sid": "S100",
+    "title": "Resource analysis and modifications of quantum computing with noisy qubits for elliptic curve discrete logarithms"
+  },
+  "R020": {
+    "v6_rid": "R020",
+    "sid": "S103",
+    "title": "Quantum Autoencoder for Enhanced Fraud Detection in Imbalanced Credit Card Dataset"
+  },
+  "R021": {
+    "v6_rid": "R021",
+    "sid": "S106",
+    "title": "Network Anomaly Detection Using Quantum Neural Networks on Noisy Quantum Computers"
+  },
+  "R022": {
+    "v6_rid": "R022",
+    "sid": "S111",
+    "title": "SalsaPicante: A Machine Learning Attack on LWE with Binary Secrets"
+  },
+  "R023": {
+    "v6_rid": "R023",
+    "sid": "S112",
+    "title": "SALSA VERDE: a machine learning attack on LWE with sparse small secrets"
+  },
+  "R025": {
+    "v6_rid": "R024",
+    "sid": "S146",
+    "title": "The role of data embedding in quantum autoencoders for improved anomaly detection"
+  },
+  "R026": {
+    "v6_rid": "R025",
+    "sid": "S166",
+    "title": "Hybrid Quantum–Classical Deep Neural Networks Based Smart Contract Vulnerability Detection"
+  },
+  "R027": {
+    "v6_rid": "R026",
+    "sid": "S167",
+    "title": "Ascertaining Susceptibilities in Smart Contracts: A Quantum Machine Learning Approach"
+  },
+  "R028": {
+    "v6_rid": "R027",
+    "sid": "S169",
+    "title": "QFDNN: A Resource-Efficient Variational Quantum Feature Deep Neural Networks for Fraud Detection and Loan Prediction"
+  },
+  "R029": {
+    "v6_rid": "R028",
+    "sid": "S170",
+    "title": "HQRNN-FD: A Hybrid Quantum Recurrent Neural Network for Fraud Detection"
+  },
+  "R030": {
+    "v6_rid": "R029",
+    "sid": "S171",
+    "title": "QFNN-FFD: Quantum Federated Neural Network for Financial Fraud Detection"
+  },
+  "R031": {
+    "v6_rid": "R030",
+    "sid": "S172",
+    "title": "A Privacy-Preserving Federated Framework with Hybrid Quantum-Enhanced Learning for Financial Fraud Detection"
+  },
+  "R032": {
+    "v6_rid": "R031",
+    "sid": "S185",
+    "title": "Grover's Oracle for the Shortest Vector Problem and Its Application in Hybrid Classical–Quantum Solvers"
+  },
+  "R033": {
+    "v6_rid": "R032",
+    "sid": "S200",
+    "title": "Minimizing CNOT-count in quantum circuit of the extended Shor’s algorithm for ECDLP"
+  },
+  "R034": {
+    "v6_rid": "R033",
+    "sid": "S201",
+    "title": "Quantum-resistance in blockchain networks"
+  },
+  "R037": {
+    "v6_rid": "R034",
+    "sid": "S231",
+    "title": "A quantum-inspired hybrid framework for ransomware detection using graph neural networks and support vector machines"
+  },
+  "R038": {
+    "v6_rid": "R035",
+    "sid": "S235",
+    "title": "Quantum deep learning-enhanced ethereum blockchain for cloud security: intrusion detection, fraud prevention, and secure data migration"
+  },
+  "R039": {
+    "v6_rid": "R036",
+    "sid": "S238",
+    "title": "CircuitHunt: Automated Quantum Circuit Screening for Superior Credit-Card Fraud Detection"
+  },
+  "R041": {
+    "v6_rid": "R037",
+    "sid": "S241",
+    "title": "Exploring Unsupervised Anomaly Detection with Quantum Boltzmann Machines in Fraud Detection"
+  },
+  "R042": {
+    "v6_rid": "R038",
+    "sid": "S243",
+    "title": "Quantum intrusion detection system using outlier analysis"
+  },
+  "R043": {
+    "v6_rid": "R039",
+    "sid": "S054",
+    "title": "Predictive Modeling of Quantum Computing Development and its Impact on Blockchain Security"
+  },
+  "R044": {
+    "v6_rid": "R040",
+    "sid": "S073",
+    "title": "Impersonation Attack Using Quantum Shor’s Algorithm Against Blockchain-Based Vehicular Ad-Hoc Network"
+  },
+  "R045": {
+    "v6_rid": "R041",
+    "sid": "S137",
+    "title": "Solving the Elliptic Curve Discrete Logarithm Problem Using Quantum Tunneling Effects on the D-Wave Advantage2 Quantum Computer"
+  },
+  "R046": {
+    "v6_rid": "R042",
+    "sid": "S139",
+    "title": "Concrete Quantum Sieve for Shortest Vector Problem With Application to Lattice-Based Cryptography"
+  },
+  "R047": {
+    "v6_rid": "R043",
+    "sid": "S063",
+    "title": "Quantum-Enhanced AML: Hybrid Quantum–Classical Graph Learning With Entity Resolution and Evidence Subgraph Discovery for Transaction Screening"
+  },
+  "R048": {
+    "v6_rid": "R044",
+    "sid": "S104",
+    "title": "Evaluating the Computational Advantages of the Variational Quantum Circuit Model in Financial Fraud Detection"
+  },
+  "R049": {
+    "v6_rid": "R045",
+    "sid": "S122",
+    "title": "Integrating Machine Learning Algorithms With Quantum Annealing Solvers for Online Fraud Detection"
+  },
+  "R050": {
+    "v6_rid": "R046",
+    "sid": "S010",
+    "title": "Hybrid Quantum Machine Learning for Intrusion Detection: A Comparative Study of QNN and QSVM Models"
+  },
+  "R052": {
+    "v6_rid": "R047",
+    "sid": "S145",
+    "title": "QATNet: A Lightweight Quantum–Classical Tabular Network for Low-Latency Intrusion Detection"
+  },
+  "R054": {
+    "v6_rid": "R048",
+    "sid": "S183",
+    "title": "Internet of Things Network Intrusion Detection System Using Quantum and Classical Machine Learning"
+  },
+  "R055": {
+    "v6_rid": "R049",
+    "sid": "S216",
+    "title": "DEQSVC: Dimensionality Reduction and Encoding Technique for Quantum Support Vector Classifier Approach to Detect DDoS Attacks"
+  },
+  "R056": {
+    "v6_rid": "R050",
+    "sid": "S003",
+    "title": "Toward Quantum-Safe Permissioned Blockchains: Evaluating Hybrid ML-DSA-65/ECDSA Signatures on Hyperledger Fabric"
+  },
+  "R057": {
+    "v6_rid": "R051",
+    "sid": "S076",
+    "title": "A Prototype for Post-Quantum Cryptographic Migration in Hyperledger Fabric"
+  },
+  "R059": {
+    "v6_rid": "R052",
+    "sid": "S221",
+    "title": "Security intrusion detection using quantum machine learning techniques"
+  }
+}

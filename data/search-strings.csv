@@ -1,0 +1,64 @@
+strand,query_id,string,source,date,hits
+RQ1,S1 = Q AND C AND S,"(""quantum"" OR ""Shor"" OR ""quantum attack"" OR ""quantum computing"" OR ""post-quantum"") AND (""blockchain"" OR ""distributed ledger"" OR ""Hyperledger"" OR ""Ethereum"" OR ""Bitcoin"" OR ""cryptocurrency"") AND (""ECDSA"" OR ""digital signature"" OR ""elliptic curve"" OR ""key recovery"" OR ""signature scheme"")",OpenAlex (title and abstract),2026-10-01,370
+RQ1,S2 = S AND C AND A,"(""ECDSA"" OR ""digital signature"" OR ""elliptic curve"" OR ""key recovery"" OR ""signature scheme"") AND (""blockchain"" OR ""distributed ledger"" OR ""Hyperledger"" OR ""Ethereum"" OR ""Bitcoin"" OR ""cryptocurrency"") AND (""anomaly detection"" OR ""attack detection"" OR ""intrusion detection"" OR ""forensic"" OR ""misbehavior"")",OpenAlex (title and abstract),2026-10-01,112
+RQ1,S2b (signature-attack variant of S2),"(""ECDSA"" OR ""signature"") AND (""blockchain"" OR ""distributed ledger"" OR ""Hyperledger"" OR ""Ethereum"" OR ""Bitcoin"" OR ""cryptocurrency"") AND (""nonce reuse"" OR ""nonce"" OR ""key compromise"" OR ""malleability"" OR ""fake transaction"" OR ""weak key"")",OpenAlex (title and abstract),2026-10-01,40
+RQ1,S3 = L AND M AND X,"(""LWE"" OR ""learning with errors"" OR ""lattice"" OR ""SVP"") AND (""machine learning"" OR ""transformer"" OR ""neural"" OR ""variational quantum"" OR ""QAOA"") AND (""attack"" OR ""cryptanalysis"" OR ""secret recovery"")",OpenAlex (title and abstract),2026-10-01,124
+RQ1,S4,"(""quantum resource estimate"" OR ""elliptic curve discrete logarithm"") AND (""Shor"" OR ""quantum"")",OpenAlex (title and abstract),2026-10-01,53
+RQ1,S5 (Fabric-specific),"(""Hyperledger Fabric"") AND (""ECDSA"" OR ""Idemix"" OR ""signature"" OR ""endorsement"" OR ""MSP"") AND (""attack"" OR ""vulnerability"" OR ""quantum"" OR ""post-quantum"")",OpenAlex (title and abstract),2026-10-01,72
+RQ1,,machine learning attack learning with errors secret recovery transformer,OpenAlex (relevance search),2026-10-01,1455
+RQ1,,SALSA transformer LWE,OpenAlex (relevance search),2026-10-01,34
+RQ1,,ECDSA nonce reuse bitcoin ethereum private key,OpenAlex (relevance search),2026-10-01,165
+RQ1,,lattice attack ECDSA biased nonce blockchain,OpenAlex (relevance search),2026-10-01,63
+RQ1,,quantum attack bitcoin private key public key exposure,OpenAlex (relevance search),2026-10-01,783
+RQ1,,Shor algorithm elliptic curve quantum resource estimate,OpenAlex (relevance search),2026-10-01,1093
+RQ2,S1,K AND A AND C,OpenAlex,2026-10-01,28
+RQ2,S2,K AND A AND F NOT C,OpenAlex,2026-10-01,89
+RQ2,S3,K AND A,OpenAlex,2026-10-01,389
+RQ2,S4,"C AND A AND ML`, sorted by `cited_by_count:desc",OpenAlex,2026-10-01,2208
+RQ2,S1b,"quantum AND (Ethereum OR Bitcoin OR cryptocurrency OR blockchain) AND (fraud OR illicit OR phishing OR anomaly OR ""money laundering"")",OpenAlex title+abstract,2026-10-01,725
+RQ2,S1b-ft,same as S1b,OpenAlex `default.search` (incl. full text),2026-10-01,16502
+RQ2,S1c,"quantum AND Elliptic AND (Bitcoin OR illicit OR ""money laundering"")",OpenAlex title+abstract / default,2026-10-01,67 / 1754
+RQ2,S1d,"(""quantum kernel"" OR ""quantum neural"" OR ""variational quantum"" OR ""quantum support vector"") AND (Ethereum OR Bitcoin OR cryptocurrency OR blockchain)",OpenAlex title+abstract / default,2026-10-01,71 / 1208
+RQ2,E1,"(Ethereum) AND (""anomaly detection"" OR ""fraud detection"" OR ""phishing detection"" OR ""Ponzi"" OR ""illicit"" OR ""money laundering"" OR ""scam"")","OpenAlex, 2025-01-01..2026-09-30",2026-10-02,269
+RQ2,E2,"(Bitcoin OR cryptocurrency) AND (""anomaly detection"" OR ""illicit"" OR ""money laundering"") AND (""graph neural network"" OR GNN)","OpenAlex, 2025-01-01..2026-09-30",2026-10-02,41
+RQ2,CR1,quantum machine learning bitcoin illicit transaction,Crossref,2026-10-01,relevance-ranked
+RQ2,CR2,quantum machine learning ethereum fraud detection,Crossref,2026-10-01,relevance-ranked
+RQ2,CR3,quantum neural network cryptocurrency fraud,Crossref,2026-10-01,relevance-ranked
+RQ2,CR4,quantum support vector machine blockchain anomaly detection,Crossref,2026-10-01,relevance-ranked
+RQ2,CR5,variational quantum classifier anti-money laundering,Crossref,2026-10-01,relevance-ranked
+RQ2,CR6,quantum graph neural network bitcoin elliptic,Crossref,2026-10-01,relevance-ranked
+RQ2,CR7,quantum kernel fraud detection,Crossref,2026-10-01,relevance-ranked
+RQ2,CR8,hybrid quantum classical ethereum phishing,Crossref,2026-10-01,relevance-ranked
+RQ2,CR9,quantum federated neural network financial fraud detection,Crossref,2026-10-01,relevance-ranked
+RQ2,CR10,quantum machine learning smart contract vulnerability,Crossref,2026-10-01,relevance-ranked
+RQ2,X1,"Guddanti quantum`, `FD4QC`, `quantum variational rewinding`, `Detecting Phishing in Ethereum Networks using Quantum Machine Learning`, `quantum machine learning Elliptic bitcoin anti-money laundering",OpenAlex `search=` (lookup),2026-10-01,8 each
+RQ3,S1 = G,"(""quantum graph neural network"" OR ""QGNN"" OR ""quantum graph"" OR ""graph quantum neural"" OR ""quantum message passing"")",OpenAlex (title and abstract),2026-10-01,409
+RQ3,S2 = Q AND E,"(""quantum neural network"" OR ""variational quantum"" OR ""parameterized quantum circuit"") AND (""equivariant"" OR ""geometric quantum machine learning"" OR ""permutation"" OR ""symmetry"")",OpenAlex (title and abstract),2026-10-01,248
+RQ3,S3 = Q AND T,"(""quantum neural network"" OR ""variational quantum"" OR ""parameterized quantum circuit"") AND (""barren plateau"" OR ""trainability"" OR ""vanishing gradient"")",OpenAlex (title and abstract),2026-10-01,889
+RQ3,S4 = N AND C AND A,"(""graph neural network"" OR ""GNN"" OR ""graph convolutional"" OR ""graph attention"" OR ""GraphSAGE"") AND (""blockchain"" OR ""Ethereum"" OR ""Bitcoin"" OR ""cryptocurrency"") AND (""anomaly"" OR ""fraud"" OR ""illicit"" OR ""phishing"" OR ""money laundering"")",OpenAlex (title and abstract),2026-10-01,227
+RQ3,S5 (scope extension requested by supervisor),"(""quantum walk"" OR ""quantum kernel"" OR ""graph kernel"" OR ""QAOA"" OR ""quantum reservoir"" OR ""quantum annealing"" OR ""QUBO"" OR ""quantum-inspired"" OR ""tensor network"" OR ""quantum graph kernel"") AND (""graph"" OR ""network"") AND (""anomaly"" OR ""fraud"" OR ""community detection"" OR ""classification"" OR ""blockchain"")",OpenAlex (title and abstract),2026-10-01,683
+RQ3,S6 = G AND C,"(G) AND (""blockchain"" OR ""Ethereum"" OR ""Bitcoin"" OR ""cryptocurrency"")",OpenAlex (title and abstract),2026-10-01,2
+RQ3,S7,"(""quantum"") AND N AND C",OpenAlex (title and abstract),2026-10-01,23
+RQ3,S8,"(""quantum"") AND C AND A",OpenAlex (title and abstract),2026-10-01,364
+RQ3,S9,"(""quantum"") AND (""Elliptic"" OR ""Ethereum"" OR ""bitcoin"" OR ""cryptocurrency"") AND (""graph"" OR ""transaction network"") AND (""illicit"" OR ""phishing"" OR ""fraud"" OR ""anomaly"" OR ""money laundering"") (no type filter)",OpenAlex (title and abstract),2026-10-01,29
+RQ3,CR,quantum graph neural network blockchain fraud,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+RQ3,CR,quantum graph neural network bitcoin,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+RQ3,CR,quantum graph neural network ethereum,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+RQ3,CR,hybrid quantum graph neural network anti-money laundering,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+RQ3,CR,variational quantum circuit Elliptic bitcoin dataset,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+RQ3,CR,quantum machine learning ethereum phishing,"Crossref (relevance-ranked, top 10 screened)",2026-10-01,relevance-ranked
+LfL,svm,"((""support vector"" OR SVM) AND (QSVM OR ""quantum support vector"" OR ""quantum kernel"")) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,437
+LfL,nn,"((""neural network"" OR MLP OR ""multilayer perceptron"") AND (""quantum neural network"" OR ""variational quantum classifier"")) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,651
+LfL,bench,"""quantum machine learning"" AND (benchmark OR benchmarking) AND (classical OR ""classical baseline"")",OpenAlex (title and abstract),2026-10-01,269
+LfL,cnn,"(CNN AND (""quantum convolutional neural network"" OR QCNN)) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,122
+LfL,knn,"((""k-nearest"" OR kNN) AND (""quantum k-nearest"" OR ""quantum kNN"" OR QkNN)) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,42
+LfL,ae,"(autoencoder AND (""quantum autoencoder"" OR ""hybrid quantum autoencoder"" OR ""quantum-classical autoencoder"")) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,32
+LfL,gnn,"((""graph neural network"" OR GNN) AND (""quantum graph neural network"" OR QGNN)) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,32
+LfL,ocsvm,"((""one-class"" OR ""isolation forest"") AND quantum) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,31
+LfL,gan,"(GAN AND (""quantum generative adversarial"" OR QGAN)) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,29
+LfL,lstm,"(LSTM AND (""quantum LSTM"" OR QLSTM OR ""quantum long short-term memory"")) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,25
+LfL,kmeans,"(""k-means"" AND ""quantum k-means"") AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,17
+LfL,rf,"(""random forest"" AND ""quantum random forest"") AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,9
+LfL,pca,"(PCA AND (""quantum principal component"" OR qPCA)) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,8
+LfL,dt,"(""decision tree"" AND ""quantum decision tree"") AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,6
+LfL,boost,"((XGBoost OR ""gradient boosting"" OR AdaBoost) AND (""quantum boosting"" OR QBoost OR ""quantum XGBoost"" OR ""quantum annealing"")) AND (""anomaly detection"" OR fraud OR intrusion OR classification OR benchmark OR comparison OR comparative)",OpenAlex (title and abstract),2026-10-01,4

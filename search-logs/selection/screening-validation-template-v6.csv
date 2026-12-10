@@ -1,0 +1,4 @@
+sid,rid_v6,stage,domain,agent_decision,agent_code,human_rater_1,human_rater_2,agree,final_decision,notes
+# Isi 20% sampel acak dari Stage 3 (51 dari 253 studi) atau seluruh 52 studi terpilih + 50 sampel acak yang dieksklusi.
+# Nilai human_rater_1 / human_rater_2: select | exclude (tulis kode EC1..EC6 / E1..E7 di notes).
+# Jalankan compute_kappa_v6.py setelah kolom human_rater_1 dan human_rater_2 terisi untuk menghitung agreement dan Cohen's kappa.

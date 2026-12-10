@@ -1,0 +1,21 @@
+{
+  "records_screened": 992,
+  "included": 253,
+  "maybe": 29,
+  "excluded": 710,
+  "moved_pdfs": 158,
+  "by_category": {
+    "quantum": 170,
+    "ml": 12,
+    "blockchain": 71
+  },
+  "by_year": {
+    "2021": 12,
+    "2022": 24,
+    "2023": 40,
+    "2024": 41,
+    "2025": 70,
+    "2026": 64
+  },
+  "bib_entries": 253
+}

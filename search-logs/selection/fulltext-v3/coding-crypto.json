@@ -1,0 +1,95 @@
+[
+  {
+    "sid": "S054",
+    "citation_short": "Švarcmajer et al. 2026",
+    "venue": "IEEE Access, vol. 14, pp. 68624-68636, DOI 10.1109/ACCESS.2026.3689963",
+    "year": 2026,
+    "family": "Threat timelines (new family proposed; no attack is executed or designed)",
+    "signature": "ECDSA-256 / secp256k1 (Bitcoin, Ethereum); Ed25519 (Solana) listed in Table 2 but not modelled separately",
+    "finding_short": "Frontier qubit trend (n=8, doubling 1.03 yr) reaches 2,330 logical qubits for ECDSA-256 in 2035-2037 (95% CI 2033-2041); +/-30% growth gives 2031-2044.",
+    "evidence_type": "model",
+    "evidence_detail": "Exponential OLS fit on log physical-qubit counts of 18 public gate-based processors 2016-2024 (frontier n=8), converted to logical qubits with fixed ratios 1000:1 / 1500:1 / 3000:1; bootstrap 2,000, LOO, b x0.7-1.3. Capacity threshold only: no Shor runtime, T-gate throughput or fidelity. Threshold 2,330 logical qubits taken from Roetteler et al. 2017. Full dataset (n=18): b=0.260, R2<0 (Fig. 7: -0.04), crossing 2064 [2043-2078].",
+    "trace_in_ledger": "Not defined as a detection trace. The paper repeats (from related work) that public keys revealed on-chain become retroactively vulnerable and that an attacker could derive private keys from exposed keys and forge transaction signatures. Inferred trace: valid-signature spends from addresses whose public keys were already exposed (reused or P2PK/dormant addresses), appearing after the crossing year.",
+    "trace_inferred": true,
+    "phase": "Before",
+    "phase_note": "Forecasts when the defect point arrives and the migration window (about 10-12 years) before it.",
+    "primary_study": true,
+    "primary_reason": "IC3: original quantitative forecasting analysis with its own compiled dataset (Table 3), regression and robustness tests. Not an attack study, so it fits RQ1 only as a timeline for the defect point, not as an attack family.",
+    "page_refs": "Threshold 2,330 and ratio derivation p.68628; scenarios and dataset p.68629; Table 3 p.68630; crossing years p.68631; bootstrap/LOO/sensitivity Figs. 3-5 p.68632; Table 5 and Fig. 7 p.68633; recommendations p.68634; Gidney 2025 (1M physical / 1,400 logical, RSA-2048) p.68626.",
+    "discrepancies_with_summary": [
+      "Minor: ringkasan says baseline 1500:1 is 'diturunkan dari' Gidney-Ekera. The paper itself computes Gidney-Ekera as an effective 1400:1 (20M physical / 14,000 logical, p.68628) and then sets baseline 1500:1 as 'consistent with' that estimate (p.68629).",
+      "Not an error in ringkasan but worth noting: the paper is internally inconsistent: Fig. 7 legend gives frontier R2=0.84 and full R2=-0.04, the text gives R2=0.85 (p.68631, p.68633); the Discussion says scenarios shift the window by about +/-3 years, while the stated crossing years differ by only 1 year each (2035/2036/2037) (p.68633).",
+      "The ringkasan critique that the Gidney 2025 ratio is <1000:1 is correct (1,000,000/1,400 = about 714:1), but that figure is for RSA-2048, not ECDLP (p.68626)."
+    ],
+    "notes": "Threshold 2,330 logical qubits is a 2017 estimate; the review's own Shor-family row cites <=1,200 logical qubits for secp256k1 (babbush2026securing), so applying the paper's model to that threshold would move crossing earlier. Excludes annealers and photonic devices. Quartile not stated in the PDF (IEEE Access is commonly Q1/Q2 in SJR; verify if needed)."
+  },
+  {
+    "sid": "S073",
+    "citation_short": "Shakib et al. 2025",
+    "venue": "IEEE Transactions on Intelligent Transportation Systems, DOI 10.1109/tits.2025.3534656 (PDF is author manuscript without venue/page header)",
+    "year": 2025,
+    "family": "Shor-type key recovery",
+    "signature": "RSA digital signatures (4-bit toy key, N=15) in a trust-based PoS blockchain VANET; ECDSA mentioned but not attacked",
+    "finding_short": "Shor factors N=15 (4-bit RSA, 8-qubit circuit) on Qiskit AerSimulator in 10.4 s mean; forged signatures get victim blocked and attacker elected miner; RSA-2048 projected 2032-2044.",
+    "evidence_type": "simulation",
+    "evidence_detail": "Quantum part: Qiskit AerSimulator (not hardware, despite 'implemented in a quantum computer'), N=15, a=7, 30 runs, 5-17 s per factorisation, total attack mean 115 s vs 10-min block window. Network part: OMNeT++ 5.6.2 / VEINS / SUMO / INET, 4 vehicles + 1 RSU, home-built C++ trust chain. RSA-2048 projection uses 2n+3 = 4,099 qubits with no error-correction overhead, fitted to the IBM roadmap.",
+    "trace_in_ledger": "Described: message volume and throughput unchanged under attack; forged-signature transactions enter the mempool and are accepted; the impersonated vehicle's trust value falls (to -1 at event #17, again at #88 and #137) until it is blocked, while the attacker's trust rises and it is selected as miner (event #93); RSU accumulated trust keeps rising (+10 per 'detected' false transaction).",
+    "trace_inferred": false,
+    "phase": "After",
+    "primary_study": true,
+    "primary_reason": "IC3: original attack model with a simulation experiment. The evidence is weak (toy key, simulator), which affects quality appraisal but not eligibility.",
+    "page_refs": "Manuscript page numbers: Shor circuit and AerSimulator p.9-10; message counts and unchanged throughput p.10-11 (Fig. 6); trust failure Figs. 7-8 p.11-12; factorisation time, 30 trials, 115 s, 4,099 qubits, 2032-2044 projection p.12-13 (Figs. 9-10).",
+    "discrepancies_with_summary": [
+      "None material. All key numbers in the ringkasan (N=15, m=7, 8 qubits/4 classical bits, 10.4 s mean, 5-17 s, 30 runs, 115 s, events #17/#93/#137, 32 RSU messages, 4,099 qubits, 2032-2044) match the PDF.",
+      "Small addition: Vehicle #3's trust also drops at event #88 (Fig. 7 marks malicious transactions at #17 and #88); the ringkasan mentions only #17 and #137."
+    ],
+    "notes": "The RSA trust-chain is a permissioned, application-specific ledger, not a public chain. Throughput-invariance is the most useful point for RQ2-style detection: detection must use content and behaviour (trust trajectories, miner selection), not volume. Background text has conceptual errors (RSA 'encrypts' signatures; Shor 'sub-exponential')."
+  },
+  {
+    "sid": "S137",
+    "citation_short": "Lin et al. 2026",
+    "venue": "Intelligent and Converged Networks 7(3):272-285, DOI 10.23919/ICN.2026.0017 (ITU/TUP, CC BY-NC-ND)",
+    "year": 2026,
+    "family": "Annealing-based ECDLP (new family proposed; not Shor-type: index calculus with Semaev polynomials, annealer finds relations)",
+    "signature": "ECC / ECDLP generally (ECDSA, ECDH named as motivation); toy prime-field curve, no ledger curve",
+    "finding_short": "D-Wave Advantage2 recovered a discrete log on a 16-bit toy curve (p=32,887, order 32,647); annealer solved only 8-bit factor-base searches; secp256k1 untouched.",
+    "evidence_type": "hardware",
+    "evidence_detail": "Real D-Wave Advantage2 (4,800-qubit Zephyr system, 20 us anneal, 4,000 reads, default EmbeddingComposite). Curve y^2 = x^3+3x+8 mod 32,887, P=(701,4968), Q=(14222,15007); factor base 19 points with 4-bit x-coordinates; nine relations combined to 404P+638Q=O giving n=32,237 (checked: 404+638*32,237 = 630*32,647). Linear elimination is classical. Penalty-coefficient reduction 80.86-91.54% (mean of Table 3 about 86.0%). Physical qubits after embedding, chain length, success rate per run and failed samples not reported. Toy size: Pollard rho needs about sqrt(32,647) = about 181 group operations classically.",
+    "trace_in_ledger": "None described (paper does not mention blockchain). Inferred: if it ever scaled, the result is a recovered private key, so the trace would match Shor-type recovery: valid signatures from exposed keys, visible only in content, timing and graph structure.",
+    "trace_inferred": true,
+    "phase": "After",
+    "phase_note": "Trace would fall after the defect; at the demonstrated scale there is no threat to any ledger curve.",
+    "primary_study": true,
+    "primary_reason": "IC3: original experiment on real quantum hardware. Eligibility risk: no ledger context at all, so it enters RQ1 only via the 'cryptography of ledger signatures' (ECDSA/ECDLP) clause.",
+    "page_refs": "Abstract p.272 (16-bit, 'highest experimental record', 80%); contributions and 'average 80.86%' p.273; hardware setup p.279-280; curve, Tables 2-3 p.280; factor base, Table 4 p.281; 404P+638Q=O, n=32,237, conclusion p.282; 256-bit scalability claim p.283.",
+    "discrepancies_with_summary": [
+      "None material. Numbers in the ringkasan (curve, p, group order, P, Q, 19-point factor base, 20 us, 4,000 reads, h and J ranges, 80.86-91.54%, mean about 86%, n=32,237) match the PDF.",
+      "Clarification: the curve has p=32,887 < 2^15.01, so it is strictly a 16-bit field (just above 2^15); group order 32,647."
+    ],
+    "notes": "The claim 'highest experimental record' is the authors'; it applies to ECDLP on quantum hardware, and the quantum step is far smaller than 16 bits (two 4-bit unknowns plus auxiliary variables). The scalability to 256-bit is asserted, not shown. Same group earlier reported annealer RSA factoring (50-bit, claimed 80-bit). Quartile not stated; journal is young (ITU/Tsinghua), likely not Q1 - verify in SJR if needed."
+  },
+  {
+    "sid": "S139",
+    "citation_short": "Kim et al. 2026",
+    "venue": "IEEE Access, vol. 14, pp. 102027-102045, DOI 10.1109/ACCESS.2026.3706759",
+    "year": 2026,
+    "family": "Heuristic attacks on lattices (Grover-based SVP solver; concrete resource estimate rather than a run attack)",
+    "signature": "ML-KEM-512/768/1024, ML-DSA-44/65/87 (NIST); SMAUG-T, HAETAE (KpqC) - via core-SVP of the underlying MLWE/MLWR lattices",
+    "finding_short": "Grover-NV sieve for ML-KEM-512 (d=375): ~8,660 logical qubits, depth 2^175.6, G-FD 2^355.6 (>MAXDEPTH 2^96, >2^157); with LSF still 2^113 years on 2^46 physical qubits.",
+    "evidence_type": "estimate",
+    "evidence_detail": "Oracle circuit (Draper CLA + quantum carry-save adder + quantum AND) built and validated at logical level in ProjectQ (ClassicalSimulator, ResourceCounter) on small sizes, then costed with the Doriguello et al. heuristic NV iteration model (gamma=0.97). Oracle ML-KEM-512: 7,761 qubits, T-depth 113,264 vs Cho et al. O_qs 4,724 qubits, T-depth 234,000 (Td-M 0.80x). Across schemes: qubits 1.34-1.64x, T-depth 0.17-0.49x, Td-M 0.23-0.80x of O_qs. Core-SVP without LSF/QROM, ML-KEM-512: #Qubit 2^13.08, FD 2^175.60, G-FD 2^355.62; ML-DSA-44 (d=394): #Qubit 2^13.88 (~15,000), FD 2^182.86, G-FD 2^371.06. Fault tolerant (surface code, 15-to-1 distillation): ML-KEM-512 no LSF 2^138 years on ~2^28 physical qubits (p=1e-3, 1 us); LSF + depth-efficient QROM 2^116 years / 2^48 qubits (p=1e-3, 1 us) or 2^113 years / 2^46 qubits (p=1e-4, 200 ns); LSF arithmetic-only also 2^116 years on 2^28 qubits (Table 10). ML-DSA-44 with LSF: 2^119-2^122 years. Sieving dimensions: ML-KEM 375/586/829, ML-DSA 394/587/818.",
+    "trace_in_ledger": "None described (paper does not mention blockchain). Inferred: no on-chain trace expected, because the attack is infeasible at standard parameters; any preparation would be entirely off-chain.",
+    "trace_inferred": true,
+    "phase": "Before",
+    "phase_note": "Concerns the replacement signatures (ML-DSA) of future PQ ledgers; supports that the defect point for ML-KEM/ML-DSA is not reached by quantum sieving.",
+    "primary_study": true,
+    "primary_reason": "IC3: original circuit design with logical-level validation and new resource analysis. Eligibility risk: no ledger context; it enters RQ1 via the 'cryptography that will replace them' clause, like the SALSA and Grover-SVP papers already in the lattice row.",
+    "page_refs": "Abstract p.102027; NIST levels and MAXDEPTH p.102029; sieving dimensions p.102033; QROM validation a=4-16 p.102033; Table 6 and iteration model p.102037; core-SVP text (FD 2^175.60, G-FD 2^355.62) p.102038; Table 7 p.102039; Table 8 and distillation (13 factories, 1,125,000 qubits each, d_c=98, 2^138 years) p.102040; Table 9 and LSF classical cost (2^140 additions, 2^84 years) p.102041; Table 10 p.102042; conclusion p.102043.",
+    "discrepancies_with_summary": [
+      "None material. All values checked in the ringkasan (Table 6 numbers, 1.34-1.64x / 0.17-0.49x / 0.23-0.80x, FD 2^175.60, G-FD 2^355.62, 2^138/2^28, 2^116/2^48, 2^113/2^46, 2^48.84 years for AES-128, 2^140 additions and 2^84 years, 13 factories x 1,125,000, d=98, 2^2277, dimensions and s0) match the PDF.",
+      "Omission worth adding: Table 10 shows LSF without QROM (arithmetic-only) also gives 2^116 years but on only 2^28 physical qubits (p=1e-3, 1 us); the 2^48/2^46 headline is the depth-efficient QROM variant, which costs more qubits for the same runtime.",
+      "Minor: the paper says LSF lowers the T_iter exponent 'by 21 to 54'; Tables 7-8 give 22 (ML-KEM-512, 157->135; ML-DSA-44, 163->141) to 54 (HAETAE-260, 376->322)."
+    ],
+    "notes": "Logical qubit counts are not the bottleneck (about 2^13-2^15 logical, 2^26-2^33 physical without QROM); runtime and depth are. Result is one core-SVP call under a single heuristic (NV, gamma=0.97), not full BKZ; progressive/tuple sieving and qLDPC not modelled. Implication for RQ1 table: standardized ML-KEM/ML-DSA parameters remain out of reach of Grover-assisted sieving, consistent with the existing lattice row. Quartile not stated in the PDF."
+  }
+]

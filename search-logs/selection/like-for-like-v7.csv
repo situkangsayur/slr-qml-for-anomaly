@@ -1,0 +1,15 @@
+pair,sid,rid,bibkey,winner,matched,integrity_flag
+SVM vs QSVM,S009,R002,dinut2026comparative,Cl.,1,no
+GNN vs QGNN,S029,R005,innan2024financial,Qu.,0,yes
+GAN vs quantum GAN,S050,R012,herr2021anomaly,Tie,1,no
+RNN vs quantum RNN,S170,R028,li2025hqrnn,Qu.,0,no
+LSTM vs QLSTM,S172,R030,sawaika2025privacy,Qu.,0,no
+PCA vs quantum PCA (IDS),S023,R004,bellante2025evaluating,Tie,1,no
+RBM vs quantum RBM/QBM,S241,R037,stein2024exploring,Mix.,0,no
+DNN vs hybrid quantum DNN,S166,R025,durgut2025hybrid,Qu.,0,no
+SVM vs QSVM,S010,R046,kerkatou2026hybrid,Qu.,0,yes
+SVM vs QSVM,S183,R048,ss2025internet,Mix.,0,yes
+GNN vs QGNN,S063,R043,nayak2026quantum,Qu.,0,yes
+TabNet vs quantum TabNet,S145,R047,danasabe2026qatnet,Qu.,1,no
+SVM vs QSVM,S221,R052,kalinin2022security,Qu.,0,yes
+CNN vs QCNN,S221,R052,kalinin2022security,Qu.,0,yes

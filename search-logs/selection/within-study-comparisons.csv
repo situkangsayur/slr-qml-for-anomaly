@@ -1,0 +1,64 @@
+rid,domain,dataset,quantum,classical,result,setting,winner
+R002,Fraud,ULB credit card (4 PCs),"QSVM, VQC","SVM, RF, XGBoost, LightGBM, CatBoost (tuned)",AUPRC 0.24 / 0.49 vs 0.60--0.74 (CatBoost),S+D,Cl.
+R010,Fraud,ULB credit card (graph),QGNN (6 qubits),GraphSAGE (untuned),PR-AUC 0.85 vs 0.77,S,Qu.
+R015,Fraud,Bank transaction network (308 accounts),QUBO community detection (CIM),"Louvain, simulated annealing",Modularity 0.709 vs 0.706; same recall 68.4\%,D,Qu.
+R023,Fraud,IBM Safer Payments card data,"QSVM, QSVM+XGBoost ensemble","XGBoost (tuned), RF",Acc. 78.8 vs 80.0; ensemble 81.0,D,Mix.
+R027,Fraud,ULB credit card,Hybrid quantum WGAN,WGAN-GP (depth/width sweep),F1 0.84--0.85 for both,S,Tie
+R045,Fraud,ULB credit card,Quantum autoencoder,Autoencoder (numbers from literature),AUC 0.947 vs acc. 0.80 (copied),L,Qu.
+R072,Fraud,Credit card; loan eligibility,Quantum-feature deep NN,"LR, KNN, SVM, ANN, RF, GB (default)",Acc. 0.822 vs 1.000 (RF/GB),D,Cl.
+R073,Fraud,Public fraud data (6 features),Hybrid quantum RNN + attention,"RNN, CNN (fixed settings)",Acc. 0.972 vs 0.956 (RNN),S,Qu.
+R075,Fraud,Card fraud (Kaggle),Federated quantum LSTM,"LSTM, one-class SVM",AUC +2--3 pp over LSTM,S,Qu.
+R005,Intrusion,KDDCUP99; CIC-IDS2017,Quantum PCA IDS,PCA / PCC IDS (tuned),F1 95.67 vs 95.81,S,Tie
+R046,Intrusion,NF-UNSW-NB15,Multi-layer QNN (IonQ Aria-1),"Extra Trees, RF, DNN (literature)",F1 0.907 sim / 0.86 hw vs 0.919 (RF) / 0.987 (DNN),L,Mix.
+R088,Intrusion,CAN-bus fuzzy attack,Quantum RBM (D-Wave),Classical RBM,Acc. 97.0--98.3 vs 86.7--95.0,S,Qu.
+R095,Intrusion,IoMT (WUSTL-EHMS),Quantum-driven graph attention,"RF, KNN, CNN-LSTM (literature)",Acc. 99.77 vs 99.00,L,Qu.
+R096,Intrusion,Ransomware (GitHub; EMBER),Quantum-inspired GNN + QSVM,"SVM, RF, XGBoost, LightGBM, GAT (tuned)",Acc. 98.02 vs 97.61 (GAT),D,Qu.
+R097,Intrusion,CICIDS2017; Elliptic,Quantum-inspired VAE (classical),Published methods (literature),AUC 98.0 vs 89.7,L,Qu.
+R099,Intrusion,SWaT; TON\_IoT,Quantum graph attention in FL,"FedAvg, Krum, trimmed mean",Acc. 98.3 vs 94.1,D,Qu.
+R100,Intrusion,Synthetic EDR,Quantum Boltzmann machine,RBM (tuned; same search),F1 0.35 (SA) / 0.14--0.21 (QPU) vs 0.33,S,Mix.
+R101,Intrusion,Own DDoS traffic,QNN with angle embedding,"AMM-CNN, ANN (literature)",Acc. 99.87 vs 98.7,L,Qu.
+R070,Smart contract,SmartBugs Wild,Hybrid quantum DNN,DNN (default),Acc. 0.915 vs 0.872,S,Qu.
+R071,Smart contract,Vulnerability sets + SolidiFI,"QNN, QSVM, VQC, QRF","Slither, Mythril, SmartCheck (rules)",Recall 82.4 vs 76.7,D,Qu.
+R093,Grid,German electricity grid,Quantum k-means,k-means (reference labels),Bal. acc. 84.8\% of reference,S,Cl.
+R034,Time series,27 chaotic forecasting tasks,Five VQ models (incl. QLSTM),"MLP, RNN, LSTM (tuned)",Classical significantly better at long horizon,S,Cl.
+R038,Time series,UCR benchmarks,Quantum autoencoder,Deep autoencoder (default),QAE better on each set (best ansatz),S,Qu.
+R102,Time series,Photovoltaic power,QLSTM,LSTM (Optuna),MAE 0.0058 vs 0.0116,S,Qu.
+R008,Image/tabular,"Hypercube, MNIST, industrial","Random QNN, hybrid CNN","NN, CNN (random search)",Statistically equivalent,S,Tie
+R009,Image/tabular,64 datasets,Fidelity / projected kernels,"RBF KRR, SVR, SVC (Optuna)",No clear advantage,S,Tie
+R011,Image/tabular,"MNIST, Fashion-MNIST",Quantum SVDD,Deep SVDD (parameter-matched),AUC 83.1 vs 70.3 (MNIST),S,Qu.
+R020,Image/tabular,Synthetic + real,Fidelity quantum kernel,Classical kernels,Comparable test scores,S,Tie
+R025,Image/tabular,"Fashion-MNIST, K-MNIST, plasticc",Bandwidth-tuned quantum kernel,"Best classical (tuned), RBF-SVM",Approaches classical,S,Tie
+R041,Image/tabular,"MNIST, F-MNIST, CIFAR-10",CNN with quantum layers,Same CNN,Acc. 96.9 vs 92.3 (MNIST),S,Qu.
+R042,Image/tabular,Ad hoc + standard sets,"QKE, QKT","SVM (lin/poly/RBF), LR (tuned)",Qu. only on ad hoc; SVM-RBF 0.98 (MNIST-PCA),S,Mix.
+R043,Image/tabular,"MNIST, CIFAR-10",PEQAD,"DSVDD, OC-GAN, DCAE",AUC 92.3 vs 94.8 (full-data DSVDD),S+D,Mix.
+R057,Image/tabular,"Musk, Arrhythmia, Satellite",Hybrid autoencoder,"Autoencoder, isolation forest",F1 0.937 vs 0.908 (Musk),S+D,Qu.
+R061,Image/tabular,"Binary MNIST, F-MNIST",QCNN (8 qubits),CNN (similar parameter count),Acc. 96.6 vs 90.4 (MNIST),S,Qu.
+R062,Image/tabular,EHR subsets,Custom quantum kernels,SVM-RBF,Better in 0\% (bal. acc.) / 92\% (F1) of cases,S,Mix.
+R076,Image/tabular,5 UCI datasets,"QSVM, QkNN, VQC","DT, kNN, RF, LR, SVM (tuned)",Classical best on 4 of 5,S+D,Mix.
+R078,Image/tabular,Agricultural images,SVM with 11 quantum kernels,SVM-RBF,AUC 0.90 vs 0.62 (sim and ibm\_osaka),S,Qu.
+R079,Image/tabular,"PIMA, Spambase, Blood",Quantum decision tree (Des-q),Decision tree,Acc. 70.3 vs 74.6 (PIMA),S,Tie
+R085,Image/tabular,Classical + quantum-labelled,Quantum random forest,"RF, SVM-RBF (fixed C)",Classical better on original labels,S,Mix.
+R103,Image/tabular,MNIST / F-MNIST AD,Hybrid VQC network,DSVDD (same parameters),AUC 88.24 vs 86.27 (MNIST),S,Qu.
+R039,Physics,HEP jets (graph),QGNN + graph compression,GNN (tuned),ROC-AUC 0.872 vs 0.870,S,Mix.
+R055,Physics,LHC anomalies; Higgs/Graviton,Quantum SVC,SVC-RBF (tuned),AUC 0.957 vs 0.971; 0.992 vs 0.939,S,Mix.
+R056,Physics,LHC 4-lepton,QML classifiers,NN (two sizes),Quantum systematically worse,D,Cl.
+R058,Physics,LHC ttbar vs heavy Higgs,Quantum autoencoder (IBM),Dense autoencoder (scanned),Higher AUC with O(10) parameters,S,Qu.
+R064,Physics,TrackML,Hybrid QGNN,GNN (same architecture),Similar at low width; worse at larger,S,Mix.
+R077,Physics,Jet tagging,Lorentz-equivariant QGNN,"CNN, LorentzNet",Acc. 74.0 vs 57.4 (CNN) / 74 (LorentzNet),S+D,Mix.
+R081,Physics,Jet tagging,"EQGNN, QGNN","EGNN, GNN (5.1k parameters)",AUC 75.2 vs 67.9; GNN 63.4 > QGNN 61.4,S,Mix.
+R018,Graph,TSP instances,Equivariant QGNN,"Nearest-neighbour heuristic, Christofides",Beats nearest-neighbour heuristic,D,Qu.
+R049,Graph,TU benchmarks (12),Quantum-walk graph kernel,"Graph kernels, graph DL",Best on 9 of 12,S,Qu.
+R068,Graph,TU benchmarks (7),Single-qubit QGNN,"GIN, R-GCN, RW-GNN",Best on 6 of 7; MUTAG 87.3 vs 88.3,S,Qu.
+R084,Graph,TU benchmarks (10),Quantum-entropic graph features,"Graph kernels, graph2vec",Best on 9 of 10; MUTAG 84.3 vs 83.2,S,Qu.
+R092,Graph,TU benchmarks (8),Quantum superposition subgraph kernel,"RW, graphlet, SP kernels",Best on 6 of 8; MUTAG 87.0 vs 88.1,S,Qu.
+V3-R047,Ledger,"Elliptic2 (Bitcoin subgraphs, time split)",GNN + 8-qubit VQC head,"LR, RF, XGBoost, GCN, GraphSAGE, GAT, Hetero-GNN; ablation without VQC","AUC 0.995 vs 0.992 (Hetero-GNN, ablation)",S+D,Qu.
+V3-R048,Fraud,"Bank alerts (Intesa Sanpaolo, 2% fraud)",VQC (2--8 qubits),"LR, RF, XGBoost, SVM, NN (no stated search)","P/R 0.962/0.995 vs 1.000/0.952 (LR), 8 PCs",D,Qu.
+V3-R049,Fraud,Israeli card transactions; bank loans,SVM-QUBO (D-Wave hybrid),12 untuned methods (no SVM),AUROC 0.99 vs 0.99; 0.57 vs 0.61 (Bal. RF),D,Cl.
+V3-R050,Intrusion,NSL-KDD,"Hybrid QNN, QSVM","SVM-RBF, RF, LR (CV)",Acc.\ 0.993 vs 0.972 (RF),S+D,Qu.
+V3-R051,Intrusion,SWaT; HAI,QSVM (8 qubits; ibm\_fez),"RBF-SVM (grid), polynomial SVM, XGBoost","F1 0.901 vs 0.996 (SWaT), 0.343 vs 0.508 (HAI)",S+D,Cl.
+V3-R052,Intrusion,OD-IDS2022; CIC-IDS2018,QATNet (4--6 qubits),"PCA-TabNet (grid), RF, LightGBM, XGBoost",Macro-F1 0.909 vs 0.943 (XGBoost),S+D,Cl.
+V3-R053,Intrusion,SWaT,Variational quantum embedding + OCSVM/IF/AE,"OCSVM, IF, AE (grid)",AUC 0.85 vs 0.87; 0.72 on ibm\_torino,S,Cl.
+V3-R054,Intrusion,"UNSW-NB15 (1,000 samples)","QSVC, QRF","SVC, RF (untuned)",Acc.\ 99.2 vs 96.65 (RF); different test sets,S,Qu.
+V4-R058,Intrusion,WUSTL-EHMS-2020 (666 matched samples),ZZ feature map + QNN/QSVM; federated QNN,"PCA+ANN, PCA+DNN, PCA+SVM, federated ANN (no search, same budget)",Acc.\ 74.4 vs 76.6; federated 54.7 vs 73.4,S,Cl.
+V4-R059,Intrusion,Own IoT stream dataset ($>$10M streams),"QSVM, QCNN (simulated)","SVM, CNN (untuned)",Acc.\ 98\% vs 0.4--0.8 per class,S,Qu.
+V4-R060,Intrusion,ICS power-system attacks (15 scenarios),Partitioned QNN (20 qubits),"MLP, InceptionNet, MTL-LSTM, FT-Transformer",F1 0.904 vs 0.898; AUC 0.973 vs 0.974,D,Tie

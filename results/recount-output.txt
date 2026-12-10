@@ -1,0 +1,19 @@
+Selected studies: 52
+By domain: {'cryptography': 18, 'financial fraud': 15, 'IT intrusion': 10, 'ledger': 9}
+By RQ: {'RQ1': 21, 'RQ3': 25, 'RQ2': 6}
+Fraud and intrusion outcomes: {'classical_better': 4, 'tie': 3, 'quantum_better': 10, 'mixed': 3, 'no_baseline': 5}
+Fraud/intrusion with a baseline (all): quantum better in 10 of 20
+Fraud/intrusion with a baseline (unflagged): quantum better in 3 of 11
+  matching=yes: 0 of 3
+  matching=partial: 7 of 12
+  matching=no: 3 of 5
+Like-for-like pairs: 14 {'Cl.': 1, 'Qu.': 9, 'Tie': 2, 'Mix.': 2} matched: 4
+Empirical QML studies: 30 trainability measured: 1
+QA1 mean: 0.542
+QA2 mean: 0.292
+QA3 mean: 0.500
+QA4 mean: 0.479
+QA5 mean: 0.292
+QA total mean: 2.104
+QA >= 3.0: quantum better in 1 of 7
+QA < 3.0: quantum better in 13 of 17

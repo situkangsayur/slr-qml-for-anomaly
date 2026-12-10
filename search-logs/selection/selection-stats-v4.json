@@ -1,0 +1,74 @@
+{
+ "v3_selected": 55,
+ "v4_selected": 60,
+ "added_from_ec4": {
+  "S003": "R056",
+  "S072": "R058",
+  "S076": "R057",
+  "S221": "R059",
+  "S229": "R060"
+ },
+ "moved_ec4_to_ec5": [
+  "S017",
+  "S234"
+ ],
+ "moved_ec4_to_ec6": [
+  "S086",
+  "S152"
+ ],
+ "still_ec4_with_preprint": {
+  "S038": "arXiv 2211.00004 (precursor); closest proxy arXiv 2607.12828, not peer reviewed"
+ },
+ "stage4_exclusions": {
+  "EC1": 77,
+  "EC4": 39,
+  "EC3": 12,
+  "EC5": 35,
+  "EC6": 30
+ },
+ "by_domain": {
+  "crypto": 19,
+  "finance": 15,
+  "cyber": 16,
+  "ledger": 10
+ },
+ "by_year_domain": {
+  "2021": {
+   "ledger": 1,
+   "finance": 1,
+   "crypto": 1
+  },
+  "2022": {
+   "crypto": 2,
+   "finance": 2,
+   "cyber": 1
+  },
+  "2023": {
+   "crypto": 5,
+   "cyber": 2
+  },
+  "2024": {
+   "finance": 4,
+   "crypto": 2,
+   "cyber": 3
+  },
+  "2025": {
+   "crypto": 3,
+   "cyber": 2,
+   "ledger": 7,
+   "finance": 5
+  },
+  "2026": {
+   "crypto": 6,
+   "finance": 3,
+   "cyber": 8,
+   "ledger": 2
+  }
+ },
+ "by_type": {
+  "article": 15,
+  "journal-article": 33,
+  "conference-paper": 7,
+  "proceedings-article": 5
+ }
+}

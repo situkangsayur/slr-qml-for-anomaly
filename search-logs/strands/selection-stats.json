@@ -1,0 +1,56 @@
+{
+ "first_selection": 253,
+ "selected": 104,
+ "excluded": {
+  "selected": 104,
+  "EC1": 77,
+  "EC4": 62,
+  "EC3": 10
+ },
+ "by_category": {
+  "quantum": 98,
+  "blockchain": 1,
+  "ml": 5
+ },
+ "by_year": {
+  "2021": 10,
+  "2022": 14,
+  "2023": 17,
+  "2024": 22,
+  "2025": 28,
+  "2026": 13
+ },
+ "by_year_cat": {
+  "quantum": [
+   10,
+   13,
+   15,
+   22,
+   26,
+   12
+  ],
+  "blockchain": [
+   0,
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "ml": [
+   0,
+   1,
+   2,
+   0,
+   1,
+   1
+  ]
+ },
+ "by_strand": {
+  "RQ1": 17,
+  "RQ2": 28,
+  "RQ2-LfL": 34,
+  "RQ3": 39
+ },
+ "journals": 92
+}

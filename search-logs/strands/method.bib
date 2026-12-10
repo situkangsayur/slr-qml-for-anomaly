@@ -1,0 +1,234 @@
+% method.bib -- methodological and style-sample references for the SLR
+% Compiled 2026-10-02. Every entry with a DOI was checked against the Crossref REST API
+% (api.crossref.org/works/<doi>) on 2026-10-01/02; author lists, volume, issue, pages
+% and dates are copied from Crossref. Exceptions are marked in the comment above each entry.
+% IEEEtran.bst prints "et al." after the first author once there are more than six authors,
+% so the long author lists below are cut with "and others".
+
+% ---------------------------------------------------------------------------
+% Kitchenham guidelines (chronological)
+% ---------------------------------------------------------------------------
+
+% No DOI (technical report). Checked against the PDF itself (title page: Version 2.3,
+% EBSE Technical Report EBSE-2007-01, Keele University and University of Durham, 9 July 2007)
+% and against reference [6] in SEGRESS. PDF: Papers-download/style-samples/kitchenham-2007-ebse-slr-guidelines.pdf
+@techreport{kitchenham2007guidelines,
+  author      = {Kitchenham, Barbara and Charters, Stuart},
+  title       = {Guidelines for Performing Systematic Literature Reviews in Software Engineering},
+  institution = {Keele University and University of Durham},
+  address     = {Keele and Durham, U.K.},
+  type        = {EBSE Technical Report},
+  number      = {EBSE-2007-01, Version 2.3},
+  month       = jul,
+  year        = {2007},
+  url         = {https://madeyski.e-informatyka.pl/download/Kitchenham07.pdf}
+}
+
+% Crossref: issued 2015-11-04 (Chapman and Hall/CRC). The printed copyright year is 2016,
+% and the proposal's pustaka.bib uses year=2016. Use the same year in both documents.
+% The key matches the proposal's key.
+@book{kitchenham2015ebse,
+  author    = {Kitchenham, Barbara Ann and Budgen, David and Brereton, Pearl},
+  title     = {Evidence-Based Software Engineering and Systematic Reviews},
+  series    = {Chapman \& Hall/CRC Innovations in Software Engineering and Software Development},
+  publisher = {CRC Press},
+  address   = {Boca Raton, FL, USA},
+  year      = {2015},
+  doi       = {10.1201/b19467}
+}
+
+@article{kitchenham2023grey,
+  author  = {Kitchenham, Barbara and Madeyski, Lech and Budgen, David},
+  title   = {How Should Software Engineering Secondary Studies Include Grey Material?},
+  journal = {IEEE Transactions on Software Engineering},
+  volume  = {49},
+  number  = {2},
+  pages   = {872--882},
+  month   = feb,
+  year    = {2023},
+  doi     = {10.1109/TSE.2022.3165938}
+}
+
+% The current SE reporting guideline for secondary studies (CC BY). The checklist is Table 9.
+@article{kitchenham2023segress,
+  author  = {Kitchenham, Barbara and Madeyski, Lech and Budgen, David},
+  title   = {{SEGRESS}: Software Engineering Guidelines for {RE}porting Secondary Studies},
+  journal = {IEEE Transactions on Software Engineering},
+  volume  = {49},
+  number  = {3},
+  pages   = {1273--1298},
+  month   = mar,
+  year    = {2023},
+  doi     = {10.1109/TSE.2022.3174092}
+}
+
+% No DOI. Supplementary material cited as [8] inside SEGRESS (explanations plus SE examples
+% for each item, and the PRISMA-S based search checklist in Sections 3.2-3.5).
+@misc{kitchenham2022segresssupp,
+  author       = {Kitchenham, Barbara and Madeyski, Lech and Budgen, David},
+  title        = {Supplementary Material for {SEGRESS}: Software Engineering Guidelines for {RE}porting Secondary Studies},
+  year         = {2022},
+  howpublished = {Online},
+  url          = {https://madeyski.e-informatyka.pl/download/SEGRESS22supplement.pdf}
+}
+
+% This paper revisits the 2002 guidelines for empirical SE research. It is NOT an SLR guideline.
+% Cite it only for context.
+@article{pfleeger2025revisited,
+  author  = {Pfleeger, Shari Lawrence and Kitchenham, Barbara Ann},
+  title   = {Evidence-Based Software Engineering Guidelines Revisited},
+  journal = {IEEE Transactions on Software Engineering},
+  volume  = {51},
+  number  = {3},
+  pages   = {814--819},
+  month   = mar,
+  year    = {2025},
+  doi     = {10.1109/TSE.2025.3526730}
+}
+
+% Newest SR-method paper by Kitchenham/Madeyski (2026). Cite it if LLMs or agents
+% take part in screening.
+@article{madeyski2026llm4screenlit,
+  author  = {Madeyski, Lech and Kitchenham, Barbara and Shepperd, Martin},
+  title   = {{LLM4SCREENLIT}: Recommendations on Assessing the Performance of Large Language Models for Screening Literature in Systematic Reviews},
+  journal = {Information and Software Technology},
+  volume  = {198},
+  pages   = {108204},
+  month   = oct,
+  year    = {2026},
+  doi     = {10.1016/j.infsof.2026.108204}
+}
+
+@article{budgen2022evolution,
+  author  = {Budgen, David and Brereton, Pearl},
+  title   = {Short Communication: Evolution of Secondary Studies in Software Engineering},
+  journal = {Information and Software Technology},
+  volume  = {145},
+  pages   = {106840},
+  month   = may,
+  year    = {2022},
+  doi     = {10.1016/j.infsof.2022.106840}
+}
+
+% ---------------------------------------------------------------------------
+% PRISMA family
+% ---------------------------------------------------------------------------
+
+% Crossref gives no volume for BMJ articles. Volume 372 comes from SEGRESS refs [11],[15]
+% and the BMJ article page.
+@article{page2021prisma,
+  author  = {Page, Matthew J. and McKenzie, Joanne E. and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy C. and Mulrow, Cynthia D. and others},
+  title   = {The {PRISMA} 2020 Statement: An Updated Guideline for Reporting Systematic Reviews},
+  journal = {BMJ},
+  volume  = {372},
+  pages   = {n71},
+  month   = mar,
+  year    = {2021},
+  doi     = {10.1136/bmj.n71}
+}
+
+@article{page2021prismaee,
+  author  = {Page, Matthew J. and Moher, David and Bossuyt, Patrick M. and Boutron, Isabelle and Hoffmann, Tammy C. and Mulrow, Cynthia D. and others},
+  title   = {{PRISMA} 2020 Explanation and Elaboration: Updated Guidance and Exemplars for Reporting Systematic Reviews},
+  journal = {BMJ},
+  volume  = {372},
+  pages   = {n160},
+  month   = mar,
+  year    = {2021},
+  doi     = {10.1136/bmj.n160}
+}
+
+@article{rethlefsen2021prismas,
+  author  = {Rethlefsen, Melissa L. and Kirtley, Shona and Waffenschmidt, Siw and Ayala, Ana Patricia and Moher, David and Page, Matthew J. and Koffel, Jonathan B. and others},
+  title   = {{PRISMA-S}: An Extension to the {PRISMA} Statement for Reporting Literature Searches in Systematic Reviews},
+  journal = {Systematic Reviews},
+  volume  = {10},
+  number  = {1},
+  pages   = {39},
+  month   = jan,
+  year    = {2021},
+  doi     = {10.1186/s13643-020-01542-z}
+}
+
+@article{tricco2018prismascr,
+  author  = {Tricco, Andrea C. and Lillie, Erin and Zarin, Wasifa and O'Brien, Kelly K. and Colquhoun, Heather and Levac, Danielle and others},
+  title   = {{PRISMA} Extension for Scoping Reviews ({PRISMA-ScR}): Checklist and Explanation},
+  journal = {Annals of Internal Medicine},
+  volume  = {169},
+  number  = {7},
+  pages   = {467--473},
+  month   = oct,
+  year    = {2018},
+  doi     = {10.7326/M18-0850}
+}
+
+% ---------------------------------------------------------------------------
+% Search-process support (cited in SEGRESS and in the Croft et al. sample)
+% ---------------------------------------------------------------------------
+
+@inproceedings{wohlin2014snowballing,
+  author    = {Wohlin, Claes},
+  title     = {Guidelines for Snowballing in Systematic Literature Studies and a Replication in Software Engineering},
+  booktitle = {Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering (EASE)},
+  pages     = {1--10},
+  month     = may,
+  year      = {2014},
+  doi       = {10.1145/2601248.2601268}
+}
+
+@article{zhang2011qgs,
+  author  = {Zhang, He and Babar, Muhammad Ali and Tell, Paolo},
+  title   = {Identifying Relevant Studies in Software Engineering},
+  journal = {Information and Software Technology},
+  volume  = {53},
+  number  = {6},
+  pages   = {625--637},
+  month   = jun,
+  year    = {2011},
+  doi     = {10.1016/j.infsof.2010.12.010}
+}
+
+% ---------------------------------------------------------------------------
+% Style samples (IEEE journals, 2023-2025). The PDFs in Papers-download/style-samples/ are legal
+% green-OA copies (arXiv author versions or the UCL repository). Cite the published version.
+% ---------------------------------------------------------------------------
+
+% Sample A: SLR in IEEE TSE (Kitchenham-based, security topic). OA copy: arXiv:2109.05740v2
+@article{croft2023svp,
+  author  = {Croft, Roland and Xie, Yongzheng and Babar, Muhammad Ali},
+  title   = {Data Preparation for Software Vulnerability Prediction: A Systematic Literature Review},
+  journal = {IEEE Transactions on Software Engineering},
+  volume  = {49},
+  number  = {3},
+  pages   = {1044--1063},
+  month   = mar,
+  year    = {2023},
+  doi     = {10.1109/TSE.2022.3171202}
+}
+
+% Sample B: PRISMA-based SLR in IEEE T-ITS (anomaly detection). Crossref: online 2024, issue Jan. 2025.
+% OA copy: UCL Discovery eprint 10205836 (submitted version)
+@article{solaas2025cav,
+  author  = {Solaas, John Roar Ventura and Mariconti, Enrico and Tuptuk, Nilufer},
+  title   = {Systematic Literature Review: Anomaly Detection in Connected and Autonomous Vehicles},
+  journal = {IEEE Transactions on Intelligent Transportation Systems},
+  volume  = {26},
+  number  = {1},
+  pages   = {43--58},
+  month   = jan,
+  year    = {2025},
+  doi     = {10.1109/TITS.2024.3495031}
+}
+
+% Sample C: non-systematic survey in IEEE COMST (blockchain anomaly detection; closest topical survey).
+% OA copy: arXiv:2112.06089v3
+@article{hassan2023blockchain,
+  author  = {Ul Hassan, Muneeb and Rehmani, Mubashir Husain and Chen, Jinjun},
+  title   = {Anomaly Detection in Blockchain Networks: A Comprehensive Survey},
+  journal = {IEEE Communications Surveys \& Tutorials},
+  volume  = {25},
+  number  = {1},
+  pages   = {289--318},
+  year    = {2023},
+  doi     = {10.1109/COMST.2022.3205643}
+}

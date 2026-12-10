@@ -1,0 +1,20 @@
+pair,sid,rid,winner,matched
+SVM vs QSVM,S009,R002,Cl.,1
+GNN vs QGNN,S029,R005,Qu.,0
+GAN vs quantum GAN,S050,R012,Tie,1
+RNN vs quantum RNN,S170,R029,Qu.,0
+LSTM vs QLSTM,S172,R031,Qu.,0
+PCA vs quantum PCA (IDS),S023,R004,Tie,1
+RBM vs quantum RBM/QBM,S210,R035,Qu.,1
+RBM vs quantum RBM/QBM,S241,R041,Mix.,0
+DNN vs hybrid quantum DNN,S166,R026,Qu.,0
+AE vs quantum AE,S103,R020,Qu.,0
+SVM vs QSVM,S010,R050,Qu.,0
+SVM vs QSVM,S015,R051,Mix.,1
+SVM vs QSVM,S183,R054,Mix.,0
+GNN vs QGNN,S063,R047,Qu.,0
+RF vs quantum RF,S183,R054,Qu.,0
+TabNet vs quantum TabNet,S145,R052,Qu.,1
+"OCSVM, IF, AE vs same with quantum embedding",S147,R053,Cl.,1
+"OCSVM, IF, AE vs same with quantum embedding",S147,R053,Cl.,1
+"OCSVM, IF, AE vs same with quantum embedding",S147,R053,Cl.,1

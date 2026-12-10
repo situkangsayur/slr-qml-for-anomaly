@@ -1,0 +1,274 @@
+[
+  {
+    "sid": "S010",
+    "citation_short": "Kerkatou et al. 2026",
+    "venue": "IEEE Access 14:77540-77556",
+    "year": 2026,
+    "dataset": "NSL-KDD (20% subset; binary and 5-class, SMOTE)",
+    "quantum_model": "H-QNN (FC1-angle/amplitude/IQP embedding-2-layer RY/RZ+linear CNOT-FC2; qubits = PCA k <= 10) and QSVM fidelity kernel (k <= 8, ~1,000 samples, 1,024 shots); PennyLane default.qubit/lightning.qubit simulator",
+    "classical_models": "SVM-RBF, RF, LR (CV on training data, grid n.r.); 'classical neural networks' named in text but absent from result tables",
+    "result_short": "Binary acc 0.993 (H-QNN) vs 0.972 (RF); 5-class macro-F1 0.9466 (H-QNN amp.) vs 0.918 (RF)",
+    "setting": "S+D",
+    "winner": "Qu.",
+    "matched": "partial",
+    "lfl_pairs": [
+      {
+        "pair": "SVM (RBF) vs QSVM",
+        "winner": "Qu.",
+        "matched": "partial",
+        "detail": "binary acc 0.988/F1 0.987 (QSVM amp., PCA 8) vs 0.963/0.961 (SVM, PCA 8); 5-class acc 0.960/F1 0.920 vs 0.895/0.890 (SVM PCA 10 vs QSVM PCA 8); QSVM on ~1,000-sample subset only"
+      }
+    ],
+    "trainability": "discussed",
+    "trainability_note": "Expressivity-trainability trade-off and 'shallow circuits improve trainability' mentioned (pp. 8, 14, 15); no gradient variance or concentration measured",
+    "tuned_classical": "yes",
+    "imbalance_metric": "no",
+    "hardware": "simulator",
+    "qubits": "2-10 (= PCA components; QSVM <= 8)",
+    "genuine_quantum": "genuine quantum (simulated)",
+    "graph_model": "no",
+    "QA1": 0.5,
+    "QA2": 0.5,
+    "QA3": 0,
+    "QA4": 0,
+    "QA5": 0,
+    "page_refs": "p.6 (=77545) PCA k sets, Fig.3-4 class balance; p.8 (=77547) Table 2 ansatz; p.10 (=77549) QSVM ~1000 samples, 1024 shots, C grid; p.11 (=77550) baselines, CV tuning, 80/20; p.13 (=77552) Table 4, Fig.12; p.14 (=77553) Table 5, Fig.13",
+    "discrepancies_with_summary": [
+      "No numeric error found; Table 4/5 values, Fig.12 contradictions (H-QNN 25% normal misclassified; QSVM 29% attack misclassified; PCA=8 labels) and Table 2 'Strongly Entangling Layers' are confirmed.",
+      "Omission: Fig.13a (p.14) shows H-QNN recall for R2L of only 0.33 (0.67 predicted as normal), which contradicts the text's claim of improved R2L/U2R detection.",
+      "Omission: Fig.4a (p.6) shows U2R at near-zero count before SMOTE, oversampled to ~13.4k, so the 5-class result rests almost entirely on synthetic U2R samples (leakage risk is larger than the summary implies).",
+      "Minor: binary SVM-RBF uses PCA 8 while RF/LR use PCA 10 (Table 4), so 'identical PCA configurations' does not hold for the best rows either."
+    ],
+    "notes": "Best-vs-best uses each paper's 'best configuration' rows; no seeds repeated, no statistical test. Accuracy-only/macro-F1 on SMOTE-balanced data, so no imbalance-aware metric. Code: github.com/raidanis/QML-IDS-NSLKDD."
+  },
+  {
+    "sid": "S015",
+    "citation_short": "Badami 2026",
+    "venue": "IEEE Access 14:49642-49654",
+    "year": 2026,
+    "dataset": "SWaT; HAI 22.04 (8 RF-Gini features; 2,500 train / 1,000 test subsample)",
+    "quantum_model": "QSVM, ZZFeatureMap 8 qubits, reps 2, linear (exact statevector sim); ~10 kernel circuits run on ibm_fez (1,024 shots, no mitigation)",
+    "classical_models": "RBF-SVM (grid C in {0.1,1,10}, gamma in {scale,auto}), tuned RBF-SVM (GridSearchCV), polynomial SVM, XGBoost (settings n.r.), RBF-SVM on all 51/86 features",
+    "result_short": "Seed 42: F1 0.901 vs 0.996 (XGBoost) SWaT; F1 0.343 vs 0.508 (XGBoost) HAI; HAI AUC 0.851 vs 0.842 (XGBoost)",
+    "setting": "S+D",
+    "winner": "Cl.",
+    "matched": "yes",
+    "lfl_pairs": [
+      {
+        "pair": "SVM (RBF) vs QSVM, HAI (5 seeds)",
+        "winner": "Qu.",
+        "matched": "yes",
+        "detail": "F1 0.375+-0.057 vs 0.259+-0.047 (p=0.028); AUC 0.851 vs 0.831; RBF recall higher (0.685 vs 0.509, p=0.008)"
+      },
+      {
+        "pair": "SVM (RBF) vs QSVM, SWaT (5 seeds)",
+        "winner": "Tie",
+        "matched": "yes",
+        "detail": "F1 0.900 vs 0.883 (p=0.116), AUC 0.991 vs 0.968 (p=0.136); seed 42 tuned RBF-SVM F1 0.904 / AUC 0.995 vs QSVM 0.901 / 0.994"
+      },
+      {
+        "pair": "Polynomial SVM vs QSVM (seed 42)",
+        "winner": "Mix.",
+        "matched": "partial",
+        "detail": "SWaT F1 0.954 vs 0.901 (Cl.); HAI F1 0.220 vs 0.343 (Qu.); poly tuning n.r."
+      }
+    ],
+    "trainability": "discussed",
+    "trainability_note": "Cites exponential concentration and claims feature selection addresses it (p.3); reports mean kernel 0.045 (sim) / 0.037 (hw), std 0.019/0.024 at 8 qubits only (Table 12), and degenerate kernels for ZZ/Pauli maps on HAI (Table 7); no scaling-with-qubits concentration analysis",
+    "tuned_classical": "yes",
+    "imbalance_metric": "yes",
+    "hardware": "simulator (all classification metrics); named real hardware ibm_fez (156q) for ~10 kernel elements only",
+    "qubits": "8",
+    "genuine_quantum": "genuine quantum",
+    "graph_model": "no",
+    "QA1": 1,
+    "QA2": 1,
+    "QA3": 1,
+    "QA4": 0.5,
+    "QA5": 1,
+    "page_refs": "p.1 abstract (AUC 0.8309+-0.050); p.4 (=49645) Table 1; p.5 (=49646) protocol, SVM grid, Table 2, ibm_fez metrics; p.6 (=49647) Table 3, Figs 6-9; p.7 (=49648) Table 4, baselines text; p.8 (=49649) Tables 5-8; p.9 (=49650) Tables 9-11; p.10 (=49651) Table 12",
+    "discrepancies_with_summary": [
+      "No numeric error found in the summary; all quoted values (Tables 2-6, 9, 12) check out.",
+      "Omission: Table 3 (p.6) and Table 6 (p.8) both claim seed 42 HAI QSVM but disagree: F1 0.297 vs 0.343, precision 0.221 vs 0.250, recall 0.455 vs 0.545, AUC 0.864 vs 0.851, acc 0.929 vs 0.931. Fig.9 matrix (18 TP, 15 FN) matches Table 6 recall, not Table 3.",
+      "Omission: classical SVM seed 42 SWaT also differs between Table 2 (F1 0.890, AUC 0.997) and Table 6 tuned RBF-SVM (F1 0.904, AUC 0.995); Fig.6 legend gives classical RBF 0.9951, caption 0.9967.",
+      "Omission: on SWaT seed 42, polynomial SVM (F1 0.954, MCC 0.949) and tuned RBF-SVM (F1 0.904, AUC 0.995) both match or beat QSVM (F1 0.901, AUC 0.994), so on SWaT QSVM does not beat even the kernel baselines (Table 6, p.8)."
+    ],
+    "notes": "Overall winner coded Cl.: XGBoost has higher F1, MCC and accuracy on both testbeds; QSVM leads only on HAI AUC (+0.009) and recall. The SVM-vs-QSVM like-for-like is Qu. on HAI and Tie on SWaT. XGBoost tuning not reported. Hardware used only for kernel-fidelity gap (r=0.86, ~17-20% degradation), not classification. Code and IBM job IDs published."
+  },
+  {
+    "sid": "S145",
+    "citation_short": "Danasabe et al. 2026",
+    "venue": "IEEE Trans. Quantum Eng. 7, Art. 3102015",
+    "year": 2026,
+    "dataset": "OD-IDS2022; CIC-IDS2018 (5 classes, balanced 200k, 80/10/10)",
+    "quantum_model": "QATNet: amplitude embedding + frozen StronglyEntanglingLayers VQC (Q = 4-6 qubits, L n.r.) + TabNet head; PennyLane lightning.gpu simulator",
+    "classical_models": "PCA-TabNet (small grid over depth/width/mask), amplitude-only TabNet, RF / LightGBM / XGBoost on amplitude-only features (tuning n.r.)",
+    "result_short": "OD-IDS2022 Q6 acc 0.9083 / macro-F1 0.9086 vs 0.9424 / 0.9426 (XGBoost on amp. features); vs PCA-TabNet 0.8697 / 0.8703",
+    "setting": "S+D",
+    "winner": "Cl.",
+    "matched": "partial",
+    "lfl_pairs": [
+      {
+        "pair": "TabNet (PCA) vs QATNet (VQC + TabNet)",
+        "winner": "Qu.",
+        "matched": "yes",
+        "detail": "OD Q6 macro-F1 0.9086 vs 0.8703; CIC Q6 0.8982 vs 0.8928; same scaler, PCA, split, TabNet sweep; VQC adds ~0.8-1.0 macro-F1 points over amplitude-only"
+      }
+    ],
+    "trainability": "discussed",
+    "trainability_note": "Only a qualitative claim of 'stable gradient propagation' and smoother landscape from loss curves (pp.9-10); no barren-plateau or gradient-variance analysis",
+    "tuned_classical": "yes",
+    "imbalance_metric": "no",
+    "hardware": "simulator; noisy simulator (Aer FakeNairobi, FakeJakarta) applied to amplitude-only features with tree heads, QATNet itself not run under noise",
+    "qubits": "4-6",
+    "genuine_quantum": "genuine quantum (simulated); most gain from amplitude encoding, which in simulation is a classical transform (p = |x|^2)",
+    "graph_model": "no",
+    "QA1": 1,
+    "QA2": 0.5,
+    "QA3": 0,
+    "QA4": 0.5,
+    "QA5": 0,
+    "page_refs": "p.1 abstract (0.012 ms/sample); p.2 contributions (0.71 ms/sample end-to-end); p.5-6 encoding/architecture; p.7 datasets, training setup, seeds; p.8 Tables 1-2; p.9 Tables 3-4, noise text, runtime text (2.3x-2.6x); p.10 Table 5, Figs 5-6; p.12-13 Figs 10-11 (bootstrap CI, ECE)",
+    "discrepancies_with_summary": [
+      "Summary says the abstract gives an end-to-end latency of 0.71 ms/sample. The abstract gives 0.012 ms/sample (p.1); 0.71 ms/sample appears in the contribution list in the Introduction (p.2).",
+      "Summary says total training is about 2.1-2.6x baseline. The paper states 2.3x to 2.6x (p.9), consistent with Table 5: 1952.96/845.90 = 2.31 (OD) and 1802.25/702.09 = 2.57 (CIC).",
+      "All other numbers (Tables 1-5, ECE 0.0088/0.0068, per-class AUC 0.971-0.998, TabNet-PCA Q5 F1 0.8654 vs 0.8054 inconsistency) are confirmed."
+    ],
+    "notes": "Best classical (XGBoost/RF) is run only on OD-IDS2022 and only on amplitude-only features, not on raw PCA features, so the best-vs-best is on different input features (partial). Datasets are balanced, so macro-F1/AUROC are not imbalance-aware. 3 seeds, std < 0.2%, bootstrap CI for QATNet only; no between-model test. No code link. Paper also calls Q = 5 '32 qubits' (p.9), a typo."
+  },
+  {
+    "sid": "S147",
+    "citation_short": "Acampora et al. 2026",
+    "venue": "Applied Soft Computing 201:115664",
+    "year": 2026,
+    "dataset": "SWaT (4 MI-selected features; 500 normal train/val, 500 test with ~5% anomalies)",
+    "quantum_model": "Variational quantum embedding (projected <Z> features, 4 qubits, depth 2; linear/circular/full) + OCSVM/IF/AE; EvoVAQ or COBYLA; Aer statevector, IBM Torino noise model, ibm_torino",
+    "classical_models": "One-Class SVM, Isolation Forest, Autoencoder on same features (grid search, specificity objective)",
+    "result_short": "ROC AUC 0.85 (circular VQK + OCSVM, ideal) vs 0.87 (OCSVM, IF); best on ibm_torino 0.72",
+    "setting": "S",
+    "winner": "Cl.",
+    "matched": "yes",
+    "lfl_pairs": [
+      {
+        "pair": "OCSVM vs VQK + OCSVM",
+        "winner": "Cl.",
+        "matched": "yes",
+        "detail": "AUC 0.87 vs 0.85 (ideal, circular) / 0.72 (ibm_torino, EvoVAQ) / 0.52 (COBYLA)"
+      },
+      {
+        "pair": "Isolation Forest vs VQK + IF",
+        "winner": "Cl.",
+        "matched": "yes",
+        "detail": "AUC 0.87 vs best 0.62 (ideal circular)"
+      },
+      {
+        "pair": "Autoencoder vs VQK + AE",
+        "winner": "Cl.",
+        "matched": "yes",
+        "detail": "AUC 0.811 vs best 0.65 (ibm_torino linear) / 0.62 (ideal linear)"
+      }
+    ],
+    "trainability": "discussed",
+    "trainability_note": "Barren plateaus and exponential kernel concentration cited as motivation for gradient-free EvoVAQ and projected features (pp.3, 5, 13); 30 random-parameter runs show AUC ~0.5-0.6 (Fig.4) but no gradient or concentration measurement",
+    "tuned_classical": "yes",
+    "imbalance_metric": "no",
+    "hardware": "simulator; noisy simulator (IBM Torino noise model); named real hardware ibm_torino (Heron r1, 133q)",
+    "qubits": "4",
+    "genuine_quantum": "genuine quantum",
+    "graph_model": "no",
+    "QA1": 1,
+    "QA2": 0.5,
+    "QA3": 0,
+    "QA4": 1,
+    "QA5": 0,
+    "page_refs": "p.3-4 framework, grid search for classical models; p.4-5 preprocessing, 5% anomaly rate, noise model; p.8 Fig.3 baselines, setup (500/500, calibration); p.9 Fig.4 random runs; p.10 Fig.5 (all VQK AUCs, read from legends)",
+    "discrepancies_with_summary": [
+      "None. All AUC values (Fig.3: 0.87/0.87/0.8110; Fig.5 rows ideal, ibm_torino EvoVAQ, ibm_torino COBYLA) were re-read from high-resolution legends and match the summary. Calibration figures and EvoVAQ/COBYLA limits also match."
+    ],
+    "notes": "AUC only, from figure legends; single optimised run per configuration, no repeats or statistics; tiny test set (~25 anomalies). Section 5.1 describes both noise-model simulation and real-device execution, while the Fig.5 caption says rows 3-4 are 'on the ibm_torino quantum device'. The 'quantum kernel' is a projected feature map, not a fidelity kernel. Code public; data stated confidential."
+  },
+  {
+    "sid": "S183",
+    "citation_short": "S. S. et al. 2025",
+    "venue": "IET Quantum Communication 6:e70020",
+    "year": 2025,
+    "dataset": "UNSW-NB15 (1,000-sample subset, 4 features, binary)",
+    "quantum_model": "QSVC (PauliFeatureMap [z,y,z], dimension 3, reps 1; ~3 qubits) with COBYLA-optimised circuit; QRF (conceptual); Qiskit simulator, no noise",
+    "classical_models": "SVC-RBF, RF (scikit-learn, no tuning reported)",
+    "result_short": "Acc 99.2 (QSVC + COBYLA) / 99.78 (QRF) vs 96.65 (RF); without optimiser QSVC 95.37 vs SVC 96.44",
+    "setting": "S",
+    "winner": "Qu.",
+    "matched": "no",
+    "lfl_pairs": [
+      {
+        "pair": "SVM vs QSVC",
+        "winner": "Mix.",
+        "matched": "no",
+        "detail": "95.37 vs 96.44 without optimiser (Cl.); 99.2 vs 96.44 after COBYLA given only to the quantum side (Qu.); confusion matrices imply different test sets (300 vs 200)"
+      },
+      {
+        "pair": "RF vs QRF",
+        "winner": "Qu.",
+        "matched": "partial",
+        "detail": "98 (no optimiser) / 99.78 vs 96.65; QRF construction unspecified and its confusion-matrix panel is a classical DecisionTree matrix"
+      }
+    ],
+    "trainability": "none",
+    "trainability_note": "Not addressed",
+    "tuned_classical": "no",
+    "imbalance_metric": "no",
+    "hardware": "simulator",
+    "qubits": "3 (inferred from feature-map dimension; n.r.)",
+    "genuine_quantum": "genuine quantum (simulated)",
+    "graph_model": "no",
+    "QA1": 0.5,
+    "QA2": 0,
+    "QA3": 0,
+    "QA4": 0,
+    "QA5": 0,
+    "page_refs": "p.1 abstract (95.3%/98%, 99.2%/99.78%); p.3-4 dataset reduction, 70/30 classes, 80:20 split, Fig.3 700/300; p.9 Tables 1-2, optimiser text, Fig.11; p.10 Fig.12, Table 3",
+    "discrepancies_with_summary": [
+      "No numeric error in the summary (Tables 1-2 values confirmed).",
+      "Omission: confusion matrices contradict the tables. Fig.11 (p.9): CSVC and CRF are identical (TN 133, FP 0, FN 7, TP 60; n = 200, so acc 96.5%, not 96.44/96.65).",
+      "Omission: Fig.12a (p.10) QSVC matrix is 204/1/1/94 (n = 300, acc 99.33%, not 99.2), so QSVC was tested on a different test set from the classical models.",
+      "Omission: Fig.12b (p.10), labelled 'Confusion Matrix of QRF', is titled 'Classical DecisionTreeClassifier confusion matrix' and is identical to the classical matrices (acc 96.5%, not 99.78%).",
+      "Extension of the summary's point: none of the six reported accuracies (96.44, 96.65, 95.37, 98, 99.2, 99.78) is attainable on a 200- or 300-sample test set except 98 on 200."
+    ],
+    "notes": "Coded matched = no because the paper's own confusion matrices show different test sets for QSVC and the classical models, the optimiser was applied only to the quantum side, and classical models are untuned. Table 3 compares against numbers copied from other papers (not used here). No code or data."
+  },
+  {
+    "sid": "S216",
+    "citation_short": "Alomari & Kumar 2023",
+    "venue": "IEEE Access 11:110570-110581",
+    "year": 2023,
+    "dataset": "CIC-DDoS2019 (DDoS_LDAP vs benign; 5,000-sample subset, FastICA to 2 features)",
+    "quantum_model": "Pegasos QSVC, ZZFeatureMap 2 qubits, reps 4 (statevector, 4,000 shots); ibm_oslo (7q) real hardware",
+    "classical_models": "none (only quantum baselines: Qiskit QSVM, QNN, QEM, QASVM, HCQNN)",
+    "result_short": "Acc 99.5% (Table 4; text 99.49) simulator, 92% on ibm_oslo; no classical baseline",
+    "setting": "--",
+    "winner": "--",
+    "matched": "--",
+    "lfl_pairs": [],
+    "trainability": "none",
+    "trainability_note": "Not addressed; only notes that a 2-qubit ZZ kernel is classically computable (p.6-7)",
+    "tuned_classical": "no",
+    "imbalance_metric": "no",
+    "hardware": "simulator; named real hardware ibm_oslo (7q)",
+    "qubits": "2",
+    "genuine_quantum": "genuine quantum",
+    "graph_model": "no",
+    "QA1": 0,
+    "QA2": 0,
+    "QA3": 0,
+    "QA4": 1,
+    "QA5": 0,
+    "page_refs": "p.4 Algorithm (StandardScaler.fit_transform on full data before split); p.5 dataset, 80 features, 5,000 samples; p.6-7 ZZFeatureMap; p.9 Tables 2-4, PCA 72%; p.10 Figs 7-8, Table 5; p.11 Table 6",
+    "discrepancies_with_summary": [
+      "No numeric error in the summary (Table 4 and Table 6 values, QSVM 2.86% vs text 3.31% confirmed).",
+      "Omission: the QSVM baseline used 5,000 shots and seed 10598 (Table 2, p.9) while DEQSVC used 4,000 shots (Table 3), on top of the different train/test sizes.",
+      "Omission: Algorithm (p.4) applies StandardScaler.fit_transform to the whole dataset before the split, so there is preprocessing leakage, beyond the summary's point that FastICA fitting is unclear.",
+      "Minor: Fig.8 (p.10) plots Quantum Ensemble wall time at ~38 s vs 31 s for QEM in Table 4."
+    ],
+    "notes": "No classical model at all, so setting/winner/matched = '--'. The earlier abstract-only row coded outcome quantum_better against 'different model families'; the full text shows all benchmarks are quantum or hybrid quantum models (re-implemented). Test set 200 samples, so 99.5% means 1 error; single run."
+  }
+]

@@ -1,0 +1,66 @@
+{
+ "v4_selected": 60,
+ "v5_selected": 52,
+ "moved_from_select": {
+  "S015": "R051 -> EC5",
+  "S072": "R058 -> EC5",
+  "S131": "R024 -> EC3",
+  "S147": "R053 -> EC5",
+  "S210": "R035 -> EC5",
+  "S229": "R060 -> EC5",
+  "S230": "R036 -> EC5",
+  "S239": "R040 -> EC5"
+ },
+ "ec5_v5": "case is neither a blockchain/ledger, nor an attack on cryptography, nor fraud/anomaly detection in finance, nor intrusion detection on IT networks or hosts; industrial-control, medical, vehicular and power-system detectors excluded unless a blockchain is part of the system",
+ "stage4_exclusions": {
+  "EC1": 77,
+  "EC4": 39,
+  "EC3": 13,
+  "EC5": 42,
+  "EC6": 30
+ },
+ "by_domain": {
+  "crypto": 18,
+  "ledger": 9,
+  "finance": 15,
+  "cyber": 10
+ },
+ "by_year_domain": {
+  "2021": {
+   "ledger": 1,
+   "finance": 1
+  },
+  "2022": {
+   "crypto": 2,
+   "finance": 2,
+   "cyber": 1
+  },
+  "2023": {
+   "crypto": 5,
+   "cyber": 1
+  },
+  "2024": {
+   "finance": 4,
+   "crypto": 2,
+   "cyber": 3
+  },
+  "2025": {
+   "crypto": 3,
+   "cyber": 2,
+   "ledger": 6,
+   "finance": 5
+  },
+  "2026": {
+   "crypto": 6,
+   "ledger": 2,
+   "finance": 3,
+   "cyber": 3
+  }
+ },
+ "by_type": {
+  "article": 14,
+  "journal-article": 26,
+  "conference-paper": 7,
+  "proceedings-article": 5
+ }
+}

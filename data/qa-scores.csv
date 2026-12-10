@@ -1,0 +1,25 @@
+id,bibkey,domain,matching_level,outcome,integrity_flag,QA1,QA2,QA3,QA4,QA5,total
+R002,dinut2026comparative,financial fraud,yes,classical_better,no,1.0,1.0,1.0,1.0,1.0,5.0
+R004,bellante2025evaluating,IT intrusion,yes,tie,no,1.0,1.0,0.5,0.5,0.0,3.0
+R005,innan2024financial,financial fraud,partial,quantum_better,yes,0.5,0.0,1.0,0.0,0.0,1.5
+R006,wang2024quantum,financial fraud,partial,tie,no,0.0,0.0,0.5,1.0,0.0,1.5
+R010,grossi2022mixed,financial fraud,no,mixed,no,0.5,1.0,0.5,1.0,0.5,3.5
+R012,herr2021anomaly,financial fraud,yes,tie,no,1.0,1.0,0.5,0.5,1.0,4.0
+R020,huot2024quantum,financial fraud,no,quantum_better,no,0.0,0.0,1.0,1.0,0.0,2.0
+R021,kukliansky2024network,IT intrusion,no,mixed,no,0.0,0.0,0.5,1.0,0.0,1.5
+R025,durgut2025hybrid,ledger,partial,quantum_better,no,1.0,0.0,0.5,0.0,1.0,2.5
+R026,sridhar2025ascertaining,ledger,no,quantum_better,yes,0.0,0.0,0.5,1.0,0.5,2.0
+R027,das2025qfdnn,financial fraud,partial,classical_better,yes,0.5,0.0,0.5,1.0,0.5,2.5
+R028,li2025hqrnn,financial fraud,partial,quantum_better,no,1.0,0.0,0.5,0.0,0.0,1.5
+R030,sawaika2025privacy,financial fraud,partial,quantum_better,no,1.0,0.0,0.0,0.0,0.0,1.0
+R034,satpathy2026quantum,IT intrusion,partial,quantum_better,yes,0.5,1.0,0.5,0.0,1.0,3.0
+R035,nagarjun2025quantum,ledger,no,quantum_better,yes,0.0,0.0,0.5,0.0,0.0,0.5
+R037,stein2024exploring,IT intrusion,partial,mixed,no,1.0,1.0,0.5,1.0,0.5,4.0
+R038,kim2024quantum,IT intrusion,no,quantum_better,yes,0.0,0.0,0.0,0.0,0.0,0.0
+R043,nayak2026quantum,ledger,partial,quantum_better,yes,1.0,0.0,0.5,0.5,0.0,2.0
+R044,tudisco2024evaluating,financial fraud,partial,quantum_better,yes,0.5,0.0,1.0,1.0,0.0,2.5
+R045,wang2022integrating,financial fraud,partial,classical_better,yes,0.5,0.0,0.0,0.5,0.0,1.0
+R046,kerkatou2026hybrid,IT intrusion,partial,quantum_better,yes,0.5,0.5,0.5,0.0,0.0,1.5
+R047,danasabe2026qatnet,IT intrusion,partial,classical_better,no,1.0,0.5,0.5,0.5,1.0,3.5
+R048,ss2025internet,IT intrusion,no,quantum_better,yes,0.0,0.0,0.5,0.0,0.0,0.5
+R052,kalinin2022security,IT intrusion,partial,quantum_better,yes,0.5,0.0,0.0,0.0,0.0,0.5
