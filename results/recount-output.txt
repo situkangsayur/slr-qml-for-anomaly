@@ -1,19 +1,41 @@
 Selected studies: 52
 By domain: {'cryptography': 18, 'financial fraud': 15, 'IT intrusion': 10, 'ledger': 9}
 By RQ: {'RQ1': 21, 'RQ3': 25, 'RQ2': 6}
-Fraud and intrusion outcomes: {'classical_better': 4, 'tie': 3, 'quantum_better': 10, 'mixed': 3, 'no_baseline': 5}
-Fraud/intrusion with a baseline (all): quantum better in 10 of 20
+Fraud and intrusion outcomes: {'classical_better': 4, 'tie': 4, 'quantum_better': 9, 'mixed': 3, 'no_baseline': 5}
+Fraud/intrusion with a baseline (all): quantum better in 9 of 20
 Fraud/intrusion with a baseline (unflagged): quantum better in 3 of 11
   matching=yes: 0 of 3
-  matching=partial: 7 of 12
+  matching=partial: 6 of 12
   matching=no: 3 of 5
-Like-for-like pairs: 14 {'Cl.': 1, 'Qu.': 9, 'Tie': 2, 'Mix.': 2} matched: 4
-Empirical QML studies: 30 trainability measured: 1
-QA1 mean: 0.542
-QA2 mean: 0.292
+Like-for-like pairs: 14 {'Cl.': 1, 'Qu.': 8, 'Tie': 3, 'Mix.': 2} matched: 4
+Empirical QML studies: 29 trainability measured: 1
+QA1 mean: 0.565
+QA2 mean: 0.304
 QA3 mean: 0.500
-QA4 mean: 0.479
-QA5 mean: 0.292
-QA total mean: 2.104
-QA >= 3.0: quantum better in 1 of 7
-QA < 3.0: quantum better in 13 of 17
+QA4 mean: 0.500
+QA5 mean: 0.304
+QA total mean: 2.174
+Empirical QML studies with a classical baseline: 23 {'classical_better': 4, 'tie': 5, 'quantum_better': 11, 'mixed': 3}
+Ledger studies with a baseline: 3, quantum better in 2
+QA threshold 2.5 (all): quantum better 2 of 10 at or above, 9 of 13 below
+QA threshold 2.5 (unflagged): quantum better 1 of 7 at or above, 3 of 5 below
+QA threshold 3.0 (all): quantum better 0 of 7 at or above, 11 of 16 below
+QA threshold 3.0 (unflagged): quantum better 0 of 6 at or above, 4 of 6 below
+QA threshold 3.5 (all): quantum better 0 of 5 at or above, 11 of 18 below
+QA threshold 3.5 (unflagged): quantum better 0 of 5 at or above, 4 of 7 below
+Trainability x outcome (empirical QML studies):
+  measured {'classical_better': 1}
+  discussed {'tie': 1, 'no_baseline': 4, 'quantum_better': 3, 'classical_better': 1}
+  none {'tie': 4, 'quantum_better': 8, 'mixed': 3, 'classical_better': 2, 'no_baseline': 2}
+Matching level x outcome (studies with a baseline):
+  yes (all): n=3 {'classical_better': 1, 'tie': 2}
+  yes (unflagged): n=3 {'classical_better': 1, 'tie': 2}
+  partial (all): n=14 {'quantum_better': 7, 'tie': 3, 'classical_better': 3, 'mixed': 1}
+  partial (unflagged): n=6 {'tie': 1, 'quantum_better': 3, 'mixed': 1, 'classical_better': 1}
+  no (all): n=6 {'mixed': 2, 'quantum_better': 4}
+  no (unflagged): n=3 {'mixed': 2, 'quantum_better': 1}
+Within-study setting S: n=9 {'Qu.': 6, 'Tie': 2, 'Mix.': 1}
+Within-study setting S+D: n=4 {'Cl.': 2, 'Qu.': 1, 'Tie': 1}
+Within-study setting D: n=7 {'Tie': 2, 'Mix.': 1, 'Cl.': 2, 'Qu.': 2}
+Within-study setting L: n=3 {'Qu.': 2, 'Mix.': 1}
+EC4 list: 39

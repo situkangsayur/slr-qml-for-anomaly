@@ -12,7 +12,7 @@ R044,tudisco2024evaluating,fraud,Bank alerts (2% fraud),VQC (2-8 qubits),"LR, RF
 R045,wang2022integrating,fraud,Card transactions; bank loans,SVM-QUBO (D-Wave hybrid solver),"12 untuned methods, no SVM",AUROC 0.99 vs 0.98; 0.57 vs 0.61; test counts inconsistent with dataset size,D,Cl.,yes
 R004,bellante2025evaluating,cyber,KDDCUP99; CIC-IDS2017,Quantum PCA IDS (classical emulation),PCA / PCC IDS (tuned),F1 95.67 vs 95.81,S,Tie,no
 R021,kukliansky2024network,cyber,NF-UNSW-NB15,Multi-layer QNN (IonQ Aria-1),"Extra Trees, RF, DNN (literature)",F1 0.907 sim. / 0.86 hw vs 0.919 (RF) / 0.987 (DNN),L,Mix.,no
-R034,satpathy2026quantum,cyber,Ransomware (GitHub; EMBER),Quantum-inspired feature selection; simulated QGNN + QSVM,"SVM, RF, XGBoost, LightGBM, GAT (tuned)",Acc. 98.02 vs 97.61 (GAT),D,Qu.,yes
+R034,satpathy2026quantum,cyber,Ransomware (GitHub; EMBER),Quantum-inspired feature selection; simulated QGNN + QSVM,"SVM, RF, XGBoost, LightGBM, GAT (tuned)",Acc. 98.02 vs 97.61 (GAT),D,Tie,yes
 R037,stein2024exploring,cyber,Synthetic EDR,Quantum Boltzmann machine,RBM (tuned; same search),F1 0.35 (SA) / 0.14-0.21 (QPU) vs 0.33,S,Mix.,no
 R038,kim2024quantum,cyber,Own DDoS traffic,QNN with angle embedding,"AMM-CNN, ANN (literature, from a CV-QKD study)",Acc. 99.87 vs 98.7,L,Qu.,yes
 R046,kerkatou2026hybrid,cyber,NSL-KDD,"Hybrid QNN, QSVM","SVM-RBF, RF, LR (CV)","Acc. 0.993 vs 0.972 (RF); QSVM on a 1,000-sample subset",S+D,Qu.,yes
@@ -21,5 +21,4 @@ R048,ss2025internet,cyber,"UNSW-NB15 (1,000 samples)","QSVC, quantum RF","SVC, R
 R052,kalinin2022security,cyber,Own IoT stream data (>10M streams),"QSVM, QCNN (emulated)","SVM, CNN (untuned)",Acc. 98% vs 0.4-0.8 per class; split not reported,S,Qu.,yes
 R025,durgut2025hybrid,ledger,SmartBugs Wild (Mythril labels),Hybrid quantum DNN (2-4 qubits),DNN (default),Acc. 0.915 vs 0.872 (best cell; 2-qubit range 0.78-0.96),S,Qu.,no
 R026,sridhar2025ascertaining,ledger,SolidiFI and vulnerability sets,"QNN, QSVM, VQC, QRF","Slither, Mythril, SmartCheck (rules)",QNN acc. 82.4 (recall 81.2) vs 76.7 (Slither),D,Qu.,yes
-R035,nagarjun2025quantum,ledger,KDD99 (NSL-KDD in another section),Quantum-inspired VAE (classical),Published methods (literature),AUC 98.0 vs 89.7,L,Qu.,yes
-R043,nayak2026quantum,ledger,Reported as Elliptic2,GNN + 8-qubit VQC head,"LR, RF, XGBoost, four GNNs; ablation",AUC 0.995 vs 0.992,S+D,Qu.,yes
+R043,nayak2026quantum,ledger,Reported as Elliptic2,GNN + 8-qubit VQC head,"LR, RF, XGBoost, four GNNs; ablation",AUC 0.995 vs 0.992,S+D,Tie,yes

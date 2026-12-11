@@ -9,7 +9,7 @@ RBM vs quantum RBM/QBM,R037,stein2024exploring,Mix.,no,no
 DNN vs hybrid quantum DNN,R025,durgut2025hybrid,Qu.,no,no
 SVM vs QSVM,R046,kerkatou2026hybrid,Qu.,no,yes
 SVM vs QSVM,R048,ss2025internet,Mix.,no,yes
-GNN vs QGNN,R043,nayak2026quantum,Qu.,no,yes
+GNN vs QGNN,R043,nayak2026quantum,Tie,no,yes
 TabNet vs quantum TabNet,R047,danasabe2026qatnet,Qu.,yes,no
 SVM vs QSVM,R052,kalinin2022security,Qu.,no,yes
 CNN vs QCNN,R052,kalinin2022security,Qu.,no,yes
