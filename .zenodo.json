@@ -5,9 +5,7 @@
   "access_right": "open",
   "license": "MIT",
   "creators": [
-    {"name": "Karisma, Hendri", "affiliation": "Institut Teknologi Bandung"},
-    {"name": "Trilaksono, Bambang Riyanto", "affiliation": "Institut Teknologi Bandung"},
-    {"name": "Suksmono, Andriyan Bayu", "affiliation": "Institut Teknologi Bandung"}
+    {"name": "Karisma, Hendri", "affiliation": "Institut Teknologi Bandung"}
   ],
   "keywords": ["quantum machine learning", "anomaly detection", "blockchain ledger", "systematic literature review", "post-quantum cryptography", "fraud detection"]
 }
