@@ -1,0 +1,13 @@
+{
+  "title": "Data for \"Quantum Machine Learning for Anomaly Detection on Blockchain Ledgers Before and After a Cryptographic Defect: A Systematic Literature Review\"",
+  "description": "Review data for the systematic literature review: search strings and hit counts, screening decisions for the 253 full-text records, coding of the 52 selected studies, quality scores, comparison tables, and the survey of blockchain datasets. Contains no third-party papers or datasets.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Karisma, Hendri", "affiliation": "Institut Teknologi Bandung"},
+    {"name": "Trilaksono, Bambang Riyanto", "affiliation": "Institut Teknologi Bandung"},
+    {"name": "Suksmono, Andriyan Bayu", "affiliation": "Institut Teknologi Bandung"}
+  ],
+  "keywords": ["quantum machine learning", "anomaly detection", "blockchain ledger", "systematic literature review", "post-quantum cryptography", "fraud detection"]
+}

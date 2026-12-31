@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it using the metadata below."
+title: "Data for \"Quantum Machine Learning for Anomaly Detection on Blockchain Ledgers Before and After a Cryptographic Defect: A Systematic Literature Review\""
+type: dataset
+license: MIT
+version: 1.0.0
+date-released: "2026-12-31"
+authors:
+  - family-names: Karisma
+    given-names: Hendri
+    affiliation: Institut Teknologi Bandung
+  - family-names: Trilaksono
+    given-names: Bambang Riyanto
+    affiliation: Institut Teknologi Bandung
+  - family-names: Suksmono
+    given-names: Andriyan Bayu
+    affiliation: Institut Teknologi Bandung
